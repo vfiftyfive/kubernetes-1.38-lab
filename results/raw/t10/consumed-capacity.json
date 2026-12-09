@@ -1,0 +1,13 @@
+[
+  {
+    "consumedCapacity": {
+      "compute": "12",
+      "memory": "1Gi"
+    },
+    "device": "gpu-0-partition-3",
+    "driver": "gpu.example.com",
+    "pool": "w1",
+    "request": "gpu",
+    "shareID": "3fe1a33b-76ac-4811-af69-bb385c22a211"
+  }
+]

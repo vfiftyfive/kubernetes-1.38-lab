@@ -1,0 +1,615 @@
+{
+  "kind": "Pod",
+  "apiVersion": "v1",
+  "metadata": {
+    "name": "worker",
+    "namespace": "default",
+    "uid": "af091ef0-2a65-4656-a93c-792cd7afe4db",
+    "resourceVersion": "5587",
+    "generation": 4,
+    "creationTimestamp": "2026-12-07T14:11:52Z",
+    "labels": {
+      "lab": "t11"
+    },
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Pod\",\"metadata\":{\"annotations\":{},\"labels\":{\"lab\":\"t11\"},\"name\":\"worker\",\"namespace\":\"default\"},\"spec\":{\"containers\":[{\"command\":[\"sleep\",\"infinity\"],\"image\":\"python:3.13-slim\",\"name\":\"runtime\",\"resources\":{\"limits\":{\"cpu\":\"500m\",\"memory\":\"512Mi\"},\"requests\":{\"cpu\":\"250m\",\"memory\":\"256Mi\"}}}],\"nodeSelector\":{\"kubernetes.io/hostname\":\"w1\"},\"priorityClassName\":\"lab-high\"}}\n"
+    },
+    "managedFields": [
+      {
+        "manager": "kubectl-client-side-apply",
+        "operation": "Update",
+        "apiVersion": "v1",
+        "time": "2026-12-07T14:11:52Z",
+        "fieldsType": "FieldsV1",
+        "fieldsV1": {
+          "f:metadata": {
+            "f:annotations": {
+              ".": {},
+              "f:kubectl.kubernetes.io/last-applied-configuration": {}
+            },
+            "f:labels": {
+              ".": {},
+              "f:lab": {}
+            }
+          },
+          "f:spec": {
+            "f:dnsPolicy": {},
+            "f:enableServiceLinks": {},
+            "f:nodeSelector": {},
+            "f:priorityClassName": {},
+            "f:restartPolicy": {},
+            "f:schedulerName": {},
+            "f:securityContext": {},
+            "f:terminationGracePeriodSeconds": {}
+          }
+        }
+      },
+      {
+        "manager": "kubectl-patch",
+        "operation": "Update",
+        "apiVersion": "v1",
+        "time": "2026-12-07T14:11:54Z",
+        "fieldsType": "FieldsV1",
+        "fieldsV1": {
+          "f:spec": {
+            "f:containers": {
+              "k:{\"name\":\"actor-1\"}": {
+                ".": {},
+                "f:command": {},
+                "f:image": {},
+                "f:imagePullPolicy": {},
+                "f:name": {},
+                "f:resources": {
+                  ".": {},
+                  "f:limits": {
+                    ".": {},
+                    "f:cpu": {},
+                    "f:memory": {}
+                  },
+                  "f:requests": {
+                    ".": {},
+                    "f:cpu": {},
+                    "f:memory": {}
+                  }
+                },
+                "f:terminationMessagePath": {},
+                "f:terminationMessagePolicy": {}
+              }
+            }
+          }
+        },
+        "subresource": "dynamic"
+      },
+      {
+        "manager": "kubelet",
+        "operation": "Update",
+        "apiVersion": "v1",
+        "time": "2026-12-07T14:13:00Z",
+        "fieldsType": "FieldsV1",
+        "fieldsV1": {
+          "f:status": {
+            "f:allocatedResources": {
+              ".": {},
+              "f:cpu": {},
+              "f:memory": {}
+            },
+            "f:conditions": {
+              "k:{\"type\":\"ContainersReady\"}": {
+                ".": {},
+                "f:lastProbeTime": {},
+                "f:lastTransitionTime": {},
+                "f:observedGeneration": {},
+                "f:status": {},
+                "f:type": {}
+              },
+              "k:{\"type\":\"Initialized\"}": {
+                ".": {},
+                "f:lastProbeTime": {},
+                "f:lastTransitionTime": {},
+                "f:observedGeneration": {},
+                "f:status": {},
+                "f:type": {}
+              },
+              "k:{\"type\":\"PodReadyToStartContainers\"}": {
+                ".": {},
+                "f:lastProbeTime": {},
+                "f:lastTransitionTime": {},
+                "f:observedGeneration": {},
+                "f:status": {},
+                "f:type": {}
+              },
+              "k:{\"type\":\"PodScheduled\"}": {
+                "f:observedGeneration": {}
+              },
+              "k:{\"type\":\"Ready\"}": {
+                ".": {},
+                "f:lastProbeTime": {},
+                "f:lastTransitionTime": {},
+                "f:observedGeneration": {},
+                "f:status": {},
+                "f:type": {}
+              }
+            },
+            "f:containerStatuses": {},
+            "f:hostIP": {},
+            "f:hostIPs": {},
+            "f:observedGeneration": {},
+            "f:phase": {},
+            "f:podIP": {},
+            "f:podIPs": {
+              ".": {},
+              "k:{\"ip\":\"10.244.1.52\"}": {
+                ".": {},
+                "f:ip": {}
+              }
+            },
+            "f:resources": {
+              ".": {},
+              "f:limits": {
+                ".": {},
+                "f:cpu": {},
+                "f:memory": {}
+              },
+              "f:requests": {
+                ".": {},
+                "f:cpu": {},
+                "f:memory": {}
+              }
+            },
+            "f:startTime": {},
+            "f:volumeStatuses": {
+              ".": {},
+              "k:{\"name\":\"kube-api-access-bqspv\"}": {
+                ".": {},
+                "f:hostPhase": {},
+                "f:name": {}
+              }
+            }
+          }
+        },
+        "subresource": "status"
+      },
+      {
+        "manager": "curl",
+        "operation": "Update",
+        "apiVersion": "v1",
+        "time": "2026-12-07T14:13:43Z",
+        "fieldsType": "FieldsV1",
+        "fieldsV1": {
+          "f:spec": {
+            "f:containers": {
+              "k:{\"name\":\"actor-2\"}": {
+                ".": {},
+                "f:command": {},
+                "f:image": {},
+                "f:imagePullPolicy": {},
+                "f:name": {},
+                "f:resources": {
+                  ".": {},
+                  "f:limits": {
+                    ".": {},
+                    "f:cpu": {},
+                    "f:memory": {}
+                  },
+                  "f:requests": {
+                    ".": {},
+                    "f:cpu": {},
+                    "f:memory": {}
+                  }
+                },
+                "f:terminationMessagePath": {},
+                "f:terminationMessagePolicy": {}
+              },
+              "k:{\"name\":\"actor-vol\"}": {
+                ".": {},
+                "f:command": {},
+                "f:image": {},
+                "f:imagePullPolicy": {},
+                "f:name": {},
+                "f:resources": {
+                  ".": {},
+                  "f:limits": {
+                    ".": {},
+                    "f:cpu": {},
+                    "f:memory": {}
+                  },
+                  "f:requests": {
+                    ".": {},
+                    "f:cpu": {},
+                    "f:memory": {}
+                  }
+                },
+                "f:terminationMessagePath": {},
+                "f:terminationMessagePolicy": {},
+                "f:volumeMounts": {
+                  ".": {},
+                  "k:{\"mountPath\":\"/cache\"}": {
+                    ".": {},
+                    "f:mountPath": {},
+                    "f:name": {}
+                  }
+                }
+              }
+            },
+            "f:volumes": {
+              "k:{\"name\":\"dyn-cache\"}": {
+                ".": {},
+                "f:emptyDir": {},
+                "f:name": {}
+              }
+            }
+          }
+        },
+        "subresource": "dynamic"
+      }
+    ]
+  },
+  "spec": {
+    "volumes": [
+      {
+        "name": "dyn-cache",
+        "emptyDir": {}
+      },
+      {
+        "name": "kube-api-access-bqspv",
+        "projected": {
+          "sources": [
+            {
+              "serviceAccountToken": {
+                "expirationSeconds": 3607,
+                "path": "token"
+              }
+            },
+            {
+              "configMap": {
+                "name": "kube-root-ca.crt",
+                "items": [
+                  {
+                    "key": "ca.crt",
+                    "path": "ca.crt"
+                  }
+                ]
+              }
+            },
+            {
+              "downwardAPI": {
+                "items": [
+                  {
+                    "path": "namespace",
+                    "fieldRef": {
+                      "apiVersion": "v1",
+                      "fieldPath": "metadata.namespace"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "defaultMode": 420
+        }
+      }
+    ],
+    "containers": [
+      {
+        "name": "actor-vol",
+        "image": "busybox:1.37",
+        "command": [
+          "sleep",
+          "infinity"
+        ],
+        "resources": {
+          "limits": {
+            "cpu": "100m",
+            "memory": "64Mi"
+          },
+          "requests": {
+            "cpu": "100m",
+            "memory": "64Mi"
+          }
+        },
+        "volumeMounts": [
+          {
+            "name": "dyn-cache",
+            "mountPath": "/cache"
+          },
+          {
+            "name": "kube-api-access-bqspv",
+            "readOnly": true,
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+          }
+        ],
+        "terminationMessagePath": "/dev/termination-log",
+        "terminationMessagePolicy": "File",
+        "imagePullPolicy": "IfNotPresent"
+      },
+      {
+        "name": "actor-2",
+        "image": "python:3.13-slim",
+        "command": [
+          "sleep",
+          "infinity"
+        ],
+        "resources": {
+          "limits": {
+            "cpu": "1",
+            "memory": "512Mi"
+          },
+          "requests": {
+            "cpu": "1",
+            "memory": "512Mi"
+          }
+        },
+        "volumeMounts": [
+          {
+            "name": "kube-api-access-bqspv",
+            "readOnly": true,
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+          }
+        ],
+        "terminationMessagePath": "/dev/termination-log",
+        "terminationMessagePolicy": "File",
+        "imagePullPolicy": "IfNotPresent"
+      },
+      {
+        "name": "actor-1",
+        "image": "python:3.13-slim",
+        "command": [
+          "sleep",
+          "infinity"
+        ],
+        "resources": {
+          "limits": {
+            "cpu": "1",
+            "memory": "1Gi"
+          },
+          "requests": {
+            "cpu": "500m",
+            "memory": "512Mi"
+          }
+        },
+        "volumeMounts": [
+          {
+            "name": "kube-api-access-bqspv",
+            "readOnly": true,
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+          }
+        ],
+        "terminationMessagePath": "/dev/termination-log",
+        "terminationMessagePolicy": "File",
+        "imagePullPolicy": "IfNotPresent"
+      }
+    ],
+    "restartPolicy": "Always",
+    "terminationGracePeriodSeconds": 30,
+    "dnsPolicy": "ClusterFirst",
+    "nodeSelector": {
+      "kubernetes.io/hostname": "w1"
+    },
+    "serviceAccountName": "default",
+    "serviceAccount": "default",
+    "nodeName": "w1",
+    "securityContext": {},
+    "schedulerName": "default-scheduler",
+    "tolerations": [
+      {
+        "key": "node.kubernetes.io/not-ready",
+        "operator": "Exists",
+        "effect": "NoExecute",
+        "tolerationSeconds": 300
+      },
+      {
+        "key": "node.kubernetes.io/unreachable",
+        "operator": "Exists",
+        "effect": "NoExecute",
+        "tolerationSeconds": 300
+      }
+    ],
+    "priorityClassName": "lab-high",
+    "priority": 10000,
+    "enableServiceLinks": true,
+    "preemptionPolicy": "PreemptLowerPriority"
+  },
+  "status": {
+    "observedGeneration": 3,
+    "phase": "Running",
+    "conditions": [
+      {
+        "type": "PodReadyToStartContainers",
+        "observedGeneration": 3,
+        "status": "True",
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-07T14:11:52Z"
+      },
+      {
+        "type": "Initialized",
+        "observedGeneration": 3,
+        "status": "True",
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-07T14:11:52Z"
+      },
+      {
+        "type": "Ready",
+        "observedGeneration": 3,
+        "status": "True",
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-07T14:13:00Z"
+      },
+      {
+        "type": "ContainersReady",
+        "observedGeneration": 3,
+        "status": "True",
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-07T14:13:00Z"
+      },
+      {
+        "type": "PodScheduled",
+        "observedGeneration": 3,
+        "status": "True",
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-07T14:11:52Z"
+      }
+    ],
+    "hostIP": "10.132.0.19",
+    "hostIPs": [
+      {
+        "ip": "10.132.0.19"
+      }
+    ],
+    "podIP": "10.244.1.52",
+    "podIPs": [
+      {
+        "ip": "10.244.1.52"
+      }
+    ],
+    "startTime": "2026-12-07T14:11:52Z",
+    "containerStatuses": [
+      {
+        "name": "actor-1",
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T14:12:24Z"
+          }
+        },
+        "lastState": {},
+        "ready": true,
+        "restartCount": 0,
+        "image": "docker.io/library/python:3.13-slim",
+        "imageID": "docker.io/library/python@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+        "containerID": "containerd://a2ade3f083f1beb67418c52676915c9b5c2e3b37feb53d295c9cf76916c464c4",
+        "started": true,
+        "allocatedResources": {
+          "cpu": "500m",
+          "memory": "512Mi"
+        },
+        "resources": {
+          "limits": {
+            "cpu": "1",
+            "memory": "1Gi"
+          },
+          "requests": {
+            "cpu": "500m",
+            "memory": "512Mi"
+          }
+        },
+        "volumeMounts": [
+          {
+            "name": "kube-api-access-bqspv",
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          }
+        ],
+        "user": {
+          "linux": {
+            "uid": 0,
+            "gid": 0,
+            "supplementalGroups": [
+              0
+            ]
+          }
+        }
+      },
+      {
+        "name": "actor-2",
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T14:13:00Z"
+          }
+        },
+        "lastState": {},
+        "ready": true,
+        "restartCount": 0,
+        "image": "docker.io/library/python:3.13-slim",
+        "imageID": "docker.io/library/python@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+        "containerID": "containerd://da159e632005acabaddf61d19f1d4431cc7bfc75a3d8a49636dc95693462bee7",
+        "started": true,
+        "allocatedResources": {
+          "cpu": "1",
+          "memory": "512Mi"
+        },
+        "resources": {
+          "limits": {
+            "cpu": "1",
+            "memory": "512Mi"
+          },
+          "requests": {
+            "cpu": "1",
+            "memory": "512Mi"
+          }
+        },
+        "volumeMounts": [
+          {
+            "name": "kube-api-access-bqspv",
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          }
+        ],
+        "user": {
+          "linux": {
+            "uid": 0,
+            "gid": 0,
+            "supplementalGroups": [
+              0
+            ]
+          }
+        }
+      },
+      {
+        "name": "runtime",
+        "state": {
+          "terminated": {
+            "exitCode": 137,
+            "reason": "Error",
+            "startedAt": "2026-12-07T14:11:52Z",
+            "finishedAt": "2026-12-07T14:12:24Z",
+            "containerID": "containerd://23e5dfb48e1aa9ddacec79d3192391d79943a276ba6ff4471fb2a0772bed0e88"
+          }
+        },
+        "lastState": {},
+        "ready": false,
+        "restartCount": 0,
+        "image": "docker.io/library/python:3.13-slim",
+        "imageID": "docker.io/library/python@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7",
+        "containerID": "containerd://23e5dfb48e1aa9ddacec79d3192391d79943a276ba6ff4471fb2a0772bed0e88",
+        "started": false,
+        "user": {
+          "linux": {
+            "uid": 0,
+            "gid": 0,
+            "supplementalGroups": [
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "qosClass": "Burstable",
+    "allocatedResources": {
+      "cpu": "1500m",
+      "memory": "1Gi"
+    },
+    "resources": {
+      "limits": {
+        "cpu": "2",
+        "memory": "1536Mi"
+      },
+      "requests": {
+        "cpu": "1500m",
+        "memory": "1Gi"
+      }
+    },
+    "volumeStatuses": [
+      {
+        "name": "kube-api-access-bqspv",
+        "hostPhase": "HostMounted"
+      }
+    ]
+  }
+}
+http=200
+actor-1 state={"running":{"startedAt":"2026-12-07T14:12:24Z"}}
+actor-2 state={"running":{"startedAt":"2026-12-07T14:13:00Z"}}
+actor-vol state={"running":{"startedAt":"2026-12-07T14:13:45Z"}}
+runtime state={"terminated":{"containerID":"containerd://23e5dfb48e1aa9ddacec79d3192391d79943a276ba6ff4471fb2a0772bed0e88","exitCode":137,"finishedAt":"2026-12-07T14:12:24Z","reason":"Error","startedAt":"2026-12-07T14:11:52Z"}}
+dyn-cache kube-api-access-bqspv

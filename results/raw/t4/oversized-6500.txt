@@ -1,0 +1,1 @@
+Error from server (Forbidden): pods "big" is forbidden: node didn't have enough allocatable resources: cpu, requested: 7900, allocatable: 6500

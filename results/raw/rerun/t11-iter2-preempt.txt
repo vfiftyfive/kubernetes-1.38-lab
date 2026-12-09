@@ -1,0 +1,20 @@
+default     14m         Normal   Preempted   pod/filler   Preempted by pod 3e807d41-d984-4644-88ab-38b2a3755d2b on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod c39c0d6e-ab6f-4f0a-ba2e-04a79120468c on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod c62737b7-4ddc-4006-bdb2-4ca64d75e500 on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod 2473fd4a-c74b-4aba-95c0-c958e7b1a579 on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod de75fd7c-b584-4e70-822e-541141237bc4 on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod ce13ec29-ddc0-4e12-8c20-43d63fd6cd9e on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod 15dbbc2f-37a3-4c8e-8598-90807449d2ac on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod 7e8a0e03-62a6-4b59-a18d-b83342ec5907 on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod 68530b24-4c90-4be3-b46b-30a72fdd192f on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod 33438a0f-5cc6-4ba7-98a2-b45bfb68939b on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod 8acbabab-7b01-469f-be35-b67a0638319c on node w1
+default     14m         Normal   Preempted   pod/filler   Preempted by pod f6a3a2d8-367a-4133-ae59-504060bf1576 on node w1
+default     13m         Normal   Preempted   pod/filler   Preempted by pod 4d52bcce-a3a5-4713-85c9-ce3664207611 on node w1
+default     13m         Normal   Preempted   pod/filler   Preempted by pod 44c3d456-0ac9-4712-a35c-3b52aa7814f9 on node w1
+default     13m         Normal   Preempted   pod/filler   Preempted by pod 19dd7cd2-54e4-44c8-bead-8af23d5a1461 on node w1
+default        2m45s       Normal    Preempted                 pod/filler                       Preempted by pod 0d7444a9-6c9c-47aa-8c62-39babc12aa36 on node w1
+default        2m46s       Warning   ResizeDeferred            pod/worker                       Pod resize OutOfcpu: {"containers":[{"name":"actor-big","resources":{"limits":{"cpu":"3","memory":"256Mi"},"requests":{"cpu":"3","memory":"256Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2,"error":"Node didn't have enough resource: cpu, requested: 3250, used: 6600, capacity: 8000"}
+default        2m44s       Normal    ResizeStarted             pod/worker                       Pod resize started: {"containers":[{"name":"actor-big","resources":{"limits":{"cpu":"3","memory":"256Mi"},"requests":{"cpu":"3","memory":"256Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2}
+default        2m44s       Normal    ResizeCompleted           pod/worker                       Pod resize completed: {"containers":[{"name":"actor-big","resources":{"limits":{"cpu":"3","memory":"256Mi"},"requests":{"cpu":"3","memory":"256Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2}
+default        2m23s       Normal    Killing                   pod/worker                       Stopping container actor-big

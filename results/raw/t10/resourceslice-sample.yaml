@@ -1,0 +1,200 @@
+apiVersion: v1
+items:
+- apiVersion: resource.k8s.io/v1
+  kind: ResourceSlice
+  metadata:
+    creationTimestamp: "2026-12-07T13:31:31Z"
+    generateName: 00000-gpu.example.com-w1-
+    generation: 1
+    name: 00000-gpu.example.com-w1-lqkhc
+    ownerReferences:
+    - apiVersion: v1
+      controller: true
+      kind: Node
+      name: w1
+      uid: 5a61dfd4-f73e-4959-abde-85886ae00013
+    resourceVersion: "3929"
+    uid: 7da3a35c-2d32-4dcb-b791-1dc2fc2c4b6b
+  spec:
+    driver: gpu.example.com
+    nodeName: w1
+    pool:
+      generation: 1
+      name: w1
+      resourceSliceCount: 2
+    sharedCounters:
+    - counters:
+        compute:
+          value: "100"
+        memory:
+          value: 80Gi
+      name: gpu-0-counters
+    - counters:
+        compute:
+          value: "100"
+        memory:
+          value: 80Gi
+      name: gpu-1-counters
+- apiVersion: resource.k8s.io/v1
+  kind: ResourceSlice
+  metadata:
+    creationTimestamp: "2026-12-07T13:31:31Z"
+    generateName: 00000-gpu.example.com-w2-
+    generation: 1
+    name: 00000-gpu.example.com-w2-fpv5q
+    ownerReferences:
+    - apiVersion: v1
+      controller: true
+      kind: Node
+      name: w2
+      uid: c81b573e-6a66-430a-bf70-95c7194596bf
+    resourceVersion: "3927"
+    uid: 38bb0757-357d-448e-ba7e-ddfee57e106f
+  spec:
+    driver: gpu.example.com
+    nodeName: w2
+    pool:
+      generation: 1
+      name: w2
+      resourceSliceCount: 2
+    sharedCounters:
+    - counters:
+        compute:
+          value: "100"
+        memory:
+          value: 80Gi
+      name: gpu-0-counters
+    - counters:
+        compute:
+          value: "100"
+        memory:
+          value: 80Gi
+      name: gpu-1-counters
+- apiVersion: resource.k8s.io/v1
+  kind: ResourceSlice
+  metadata:
+    creationTimestamp: "2026-12-07T13:31:31Z"
+    generateName: 00001-gpu.example.com-w1-
+    generation: 1
+    name: 00001-gpu.example.com-w1-fc5x2
+    ownerReferences:
+    - apiVersion: v1
+      controller: true
+      kind: Node
+      name: w1
+      uid: 5a61dfd4-f73e-4959-abde-85886ae00013
+    resourceVersion: "3930"
+    uid: a2c5b003-6514-4285-91e2-c87904828f5f
+  spec:
+    devices:
+    - allowMultipleAllocations: true
+      attributes:
+        driverVersion:
+          version: 1.0.0
+        index:
+          int: 0
+        model:
+          string: LATEST-GPU-MODEL
+        partition:
+          int: 0
+        partitionable:
+          bool: true
+        uuid:
+          string: gpu-6de5ae6f-6665-c2e7-d1c7-fb167e1f1611
+      capacity:
+        compute:
+          requestPolicy:
+            default: "12"
+            validRange:
+              max: "12"
+              min: "1"
+              step: "1"
+          value: "12"
+        memory:
+          requestPolicy:
+            default: 10Gi
+            validRange:
+              max: 10Gi
+              min: 1Gi
+              step: 1Gi
+          value: 10Gi
+      consumesCounters:
+      - counterSet: gpu-0-counters
+        counters:
+          compute:
+            value: "12"
+          memory:
+            value: 10Gi
+      name: gpu-0-partition-0
+    - allowMultipleAllocations: true
+      attributes:
+        driverVersion:
+          version: 1.0.0
+        index:
+          int: 0
+        model:
+          string: LATEST-GPU-MODEL
+        partition:
+          int: 1
+        partitionable:
+          bool: true
+        uuid:
+          string: gpu-6de5ae6f-6665-c2e7-d1c7-fb167e1f1611
+      capacity:
+        compute:
+          requestPolicy:
+            default: "12"
+            validRange:
+              max: "12"
+              min: "1"
+              step: "1"
+          value: "12"
+        memory:
+          requestPolicy:
+            default: 10Gi
+            validRange:
+              max: 10Gi
+              min: 1Gi
+              step: 1Gi
+          value: 10Gi
+      consumesCounters:
+      - counterSet: gpu-0-counters
+        counters:
+          compute:
+            value: "12"
+          memory:
+            value: 10Gi
+      name: gpu-0-partition-1
+    - allowMultipleAllocations: true
+      attributes:
+        driverVersion:
+          version: 1.0.0
+        index:
+          int: 0
+        model:
+          string: LATEST-GPU-MODEL
+        partition:
+          int: 2
+        partitionable:
+          bool: true
+        uuid:
+          string: gpu-6de5ae6f-6665-c2e7-d1c7-fb167e1f1611
+      capacity:
+        compute:
+          requestPolicy:
+            default: "12"
+            validRange:
+              max: "12"
+              min: "1"
+              step: "1"
+          value: "12"
+        memory:
+          requestPolicy:
+            default: 10Gi
+            validRange:
+              max: 10Gi
+              min: 1Gi
+              step: 1Gi
+          value: 10Gi
+      consumesCounters:
+      - counterSet: gpu-0-counters

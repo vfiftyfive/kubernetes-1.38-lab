@@ -1,0 +1,3 @@
+admission Forbidden on resize beyond allocatable — cannot reach PodResizePending/Infeasible via this path on rc.0
+Error from server (Forbidden): pods "big" is forbidden: node didn't have enough allocatable resources: cpu, requested: 9000, allocatable: 8000
+rc=1

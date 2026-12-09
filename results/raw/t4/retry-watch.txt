@@ -1,0 +1,6 @@
+{"limits":{"cpu":"500m","memory":"64Mi"},"requests":{"cpu":"500m","memory":"64Mi"}}
+PodReadyToStartContainers=True reason= msg=
+Initialized=True reason= msg=
+Ready=True reason= msg=
+ContainersReady=True reason= msg=
+PodScheduled=True reason= msg=

@@ -1,0 +1,40 @@
+=== s1 pod ===
+memory.swap.max: 0
+memory.max: 1073741824
+=== s1 containers ===
+cri-containerd-0f90184953c69057143bd5a25bebfb4f9dd3600260f4eb303ba9f0803431604d.scope:
+  memory.swap.max: 0
+cri-containerd-f7631e663ca3b42427a7b71494a60c7575ee4a76ebe3c8e0ba40d9a1bda8c917.scope:
+  memory.swap.max: max
+=== s2 pod ===
+memory.swap.max: 274120704
+memory.max: 2147483648
+=== s2 containers ===
+cri-containerd-16988e876a4130122345a47a4ff188df0235aa3c87b37a1c9b98dec4e892f950.scope:
+  memory.swap.max: max
+cri-containerd-de6d344ee9ec12bc59ca71084da7e98e0f2d610b7a2eb4aa0f417bd8ee673912.scope:
+  memory.swap.max: max
+=== s3 pod ===
+memory.swap.max: 274120704
+memory.max: 2147483648
+=== s3 containers ===
+cri-containerd-b68aa76c4081869362bb0ec7fee1fce5df63545e21a65811231c02aa5518e4d3.scope:
+  memory.swap.max: 68530176
+cri-containerd-ffea48edab8c9f5a95c6fe49e85feaa8c5725948c9a779faf8fd1ae2f5941ce9.scope:
+  memory.swap.max: max
+=== s4 pod ===
+memory.swap.max: 274120704
+memory.max: 2147483648
+=== s4 containers ===
+cri-containerd-14ded0e4e7fd1c0b47dd285c09cb4d19d8f5650e435d9c755b93922bd6d83b57.scope:
+  memory.swap.max: 0
+cri-containerd-b59e480c5d9ed3e6af63a7b9c7d79e15eb668fba6b6d8f0723c578b091264dd1.scope:
+  memory.swap.max: max
+=== s5 pod ===
+memory.swap.max: max
+memory.max: 2147483648
+=== s5 containers ===
+cri-containerd-2a795e61019a0f90ec64983f5dd3734cf394c6077251357ed5a0fb9d36717fc0.scope:
+  memory.swap.max: max
+cri-containerd-c368ba4cf28b31014dc15aa00b0f7a2ca5f31ebde97546d9e52b8e5c373a7243.scope:
+  memory.swap.max: 274120704

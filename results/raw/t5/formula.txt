@@ -1,0 +1,4 @@
+NodeTotalMemory=33646891008
+TotalPodsSwapAvailable=8589930496
+formula(1Gi)=274122433
+formula(256Mi)=68530608

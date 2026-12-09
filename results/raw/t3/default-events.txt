@@ -1,0 +1,90 @@
+default        71s         Normal    ResizeStarted             pod/t1-shared                    Pod resize started: {"containers":[{"name":"app","resources":{}},{"name":"agent","resources":{}}],"generation":3}
+default        60s         Normal    ResizeStarted             pod/t1-shared                    Pod resize started: {"containers":[{"name":"app","resources":{}},{"name":"agent","resources":{}}],"generation":4}
+default        60s         Normal    ResizeCompleted           pod/t1-shared                    Pod resize completed: {"containers":[{"name":"app","resources":{}},{"name":"agent","resources":{}}],"generation":4}
+default        51s         Normal    Pulled                    pod/t2-container-only            Container image "nginx:1.29" already present on machine and can be accessed by the pod
+default        51s         Normal    ResizeStarted             pod/t2-container-only            Pod resize started: {"containers":[{"name":"app","resources":{"limits":{"cpu":"200m","memory":"128Mi"},"requests":{"cpu":"100m","memory":"64Mi"}}}],"generation":2}
+default        50s         Normal    ResizeCompleted           pod/t2-container-only            Pod resize completed: {"containers":[{"name":"app","resources":{"limits":{"cpu":"200m","memory":"128Mi"},"requests":{"cpu":"100m","memory":"64Mi"}}}],"generation":2}
+default        28s         Normal    Scheduled                 pod/hi                           Successfully assigned default/hi to w1
+default        28s         Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        27s         Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        27s         Normal    Created                   pod/filler                       Container created
+default        27s         Normal    Started                   pod/filler                       Container started
+default        27s         Normal    Started                   pod/hi                           Container started
+default        27s         Normal    Created                   pod/hi                           Container created
+default        27s         Normal    Pulled                    pod/hi                           Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        10s         Normal    Killing                   pod/hi                           Stopping container app
+default        9s          Normal    Killing                   pod/filler                       Stopping container pause
+default        5s          Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        5s          Normal    Scheduled                 pod/hi                           Successfully assigned default/hi to w1
+default        4s          Normal    Pulled                    pod/hi                           Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        4s          Normal    Started                   pod/filler                       Container started
+default        4s          Normal    Created                   pod/filler                       Container created
+default        4s          Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        4s          Normal    Created                   pod/hi                           Container created
+default        4s          Normal    Started                   pod/hi                           Container started
+default        1s          Normal    Preempted                 pod/filler                       Preempted by pod 3d08f43c-2e59-483f-a69b-78e1426426ff on node w1
+default        1s          Normal    Killing                   pod/filler                       Stopping container pause
+default        1s          Normal    ResizeCompleted           pod/hi                           Pod resize completed: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        1s          Normal    ResizeStarted             pod/hi                           Pod resize started: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        1s          Warning   ResizeDeferred            pod/hi                           Pod resize OutOfcpu: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2,"error":"Node didn't have enough resource: cpu, requested: 3000, used: 6300, capacity: 8000"}
+default        1s          Warning   FailedScheduling          pod/hi                           0/1 nodes are available: 1 Insufficient cpu. preemption: found potential victims for pod resize on node w1, preempting 1 victims
+default        19s         Normal    Killing                   pod/filler                       Stopping container pause
+default        15s         Normal    Scheduled                 pod/hi                           Successfully assigned default/hi to w1
+default        15s         Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        14s         Normal    Started                   pod/filler                       Container started
+default        14s         Normal    Started                   pod/hi                           Container started
+default        14s         Normal    Created                   pod/hi                           Container created
+default        14s         Normal    Pulled                    pod/hi                           Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        14s         Normal    Created                   pod/filler                       Container created
+default        14s         Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        11s         Normal    ResizeStarted             pod/hi                           Pod resize started: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        11s         Normal    Preempted                 pod/filler                       Preempted by pod 3d08f43c-2e59-483f-a69b-78e1426426ff on node w1
+default        11s         Warning   FailedScheduling          pod/hi                           0/1 nodes are available: 1 Insufficient cpu. preemption: found potential victims for pod resize on node w1, preempting 1 victims
+default        11s         Normal    ResizeCompleted           pod/hi                           Pod resize completed: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        11s         Normal    Killing                   pod/filler                       Stopping container pause
+default        11s         Warning   ResizeDeferred            pod/hi                           Pod resize OutOfcpu: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2,"error":"Node didn't have enough resource: cpu, requested: 3000, used: 6300, capacity: 8000"}
+default        9s          Normal    Killing                   pod/hi                           Stopping container app
+default        4s          Normal    Started                   pod/filler                       Container started
+default        4s          Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        4s          Normal    Created                   pod/filler                       Container created
+default        4s          Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        4s          Normal    Scheduled                 pod/hi                           Successfully assigned default/hi to w1
+default        4s          Normal    Pulled                    pod/hi                           Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        3s          Normal    Created                   pod/hi                           Container created
+default        3s          Normal    Started                   pod/hi                           Container started
+default        1s          Normal    Killing                   pod/filler                       Stopping container pause
+default        1s          Normal    Preempted                 pod/filler                       Preempted by pod 36f3c6f9-fc6a-422a-a12e-910af9a02268 on node w1
+default        1s          Warning   ResizeDeferred            pod/hi                           Pod resize OutOfcpu: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2,"error":"Node didn't have enough resource: cpu, requested: 3000, used: 6300, capacity: 8000"}
+default        1s          Warning   FailedScheduling          pod/hi                           0/1 nodes are available: 1 Insufficient cpu. preemption: found potential victims for pod resize on node w1, preempting 1 victims
+default        1s          Normal    ResizeStarted             pod/hi                           Pod resize started: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        1s          Normal    ResizeCompleted           pod/hi                           Pod resize completed: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        17s         Normal    Killing                   pod/hi                           Stopping container app
+default        12s         Normal    Scheduled                 pod/hi                           Successfully assigned default/hi to w1
+default        12s         Normal    Pulled                    pod/hi                           Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        12s         Normal    Created                   pod/filler                       Container created
+default        12s         Normal    Started                   pod/filler                       Container started
+default        12s         Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        12s         Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        11s         Normal    Started                   pod/hi                           Container started
+default        11s         Normal    Created                   pod/hi                           Container created
+default        9s          Warning   FailedScheduling          pod/hi                           0/1 nodes are available: 1 Insufficient cpu. preemption: found potential victims for pod resize on node w1, preempting 1 victims
+default        9s          Normal    ResizeCompleted           pod/hi                           Pod resize completed: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        9s          Normal    Preempted                 pod/filler                       Preempted by pod 36f3c6f9-fc6a-422a-a12e-910af9a02268 on node w1
+default        9s          Normal    Killing                   pod/filler                       Stopping container pause
+default        9s          Normal    ResizeStarted             pod/hi                           Pod resize started: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        9s          Warning   ResizeDeferred            pod/hi                           Pod resize OutOfcpu: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2,"error":"Node didn't have enough resource: cpu, requested: 3000, used: 6300, capacity: 8000"}
+default        8s          Normal    Killing                   pod/hi                           Stopping container app
+default        4s          Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        4s          Normal    Scheduled                 pod/hi                           Successfully assigned default/hi to w1
+default        3s          Normal    Started                   pod/hi                           Container started
+default        3s          Normal    Created                   pod/filler                       Container created
+default        3s          Normal    Started                   pod/filler                       Container started
+default        3s          Normal    Pulled                    pod/hi                           Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        3s          Normal    Created                   pod/hi                           Container created
+default        3s          Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        1s          Normal    Preempted                 pod/filler                       Preempted by pod 34c30c33-9c08-4c18-9428-f186e9b7e0d7 on node w1
+default        1s          Normal    Killing                   pod/filler                       Stopping container pause
+default        1s          Warning   ResizeDeferred            pod/hi                           Pod resize OutOfcpu: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2,"error":"Node didn't have enough resource: cpu, requested: 3000, used: 6300, capacity: 8000"}
+default        1s          Warning   FailedScheduling          pod/hi                           0/1 nodes are available: 1 Insufficient cpu. preemption: found potential victims for pod resize on node w1, preempting 1 victims
+default        1s          Normal    ResizeStarted             pod/hi                           Pod resize started: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        1s          Normal    ResizeCompleted           pod/hi                           Pod resize completed: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}

@@ -1,0 +1,43 @@
+### Iter3 (agent capped 128Mi, try 600Mi)
+```
+memory.max: 536870912
+cri-containerd-6ca5af58b0f7410ce2ac2490aa4cdb95c675eaca6cb094864b1714773943c231.scope:
+  memory.max: 134217728
+cri-containerd-83f3e38f0665a7bf6a9a73ad39e55df5f800dab9b3d3f1d5196cac9c842dcc83.scope:
+  memory.max: 536870912
+cri-containerd-bfc6467fcdd7bd9fa81e728dba69cc75f5a83e3532275b5861eac789a6e7ad8c.scope:
+  memory.max: max
+agent restart=1
+app restart=0
+memory.events: low 0
+high 0
+max 24
+oom 1
+oom_kill 5
+oom_group_kill 1
+sock_throttled 0
+cri-containerd-6ca5af58b0f7410ce2ac2490aa4cdb95c675eaca6cb094864b1714773943c231.scope:
+  memory.events: low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+cri-containerd-83f3e38f0665a7bf6a9a73ad39e55df5f800dab9b3d3f1d5196cac9c842dcc83.scope:
+  memory.events: low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+cri-containerd-bfc6467fcdd7bd9fa81e728dba69cc75f5a83e3532275b5861eac789a6e7ad8c.scope:
+  memory.events: low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+```

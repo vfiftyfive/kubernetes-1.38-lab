@@ -1,0 +1,15 @@
+### Add pod-level to container-only pod (rc=0)
+```
+pod/t2-container-only patched
+{"limits":{"cpu":"500m","memory":"256Mi"},"requests":{"cpu":"250m","memory":"128Mi"}}
+[{"lastProbeTime":null,"lastTransitionTime":"2026-12-07T13:17:38Z","observedGeneration":2,"status":"True","type":"PodReadyToStartContainers"},{"lastProbeTime":null,"lastTransitionTime":"2026-12-07T13:17:38Z","observedGeneration":2,"status":"True","type":"Initialized"},{"lastProbeTime":null,"lastTransitionTime":"2026-12-07T13:17:38Z","observedGeneration":2,"status":"True","type":"Ready"},{"lastProbeTime":null,"lastTransitionTime":"2026-12-07T13:17:38Z","observedGeneration":2,"status":"True","type":"ContainersReady"},{"lastProbeTime":null,"lastTransitionTime":"2026-12-07T13:17:38Z","observedGeneration":2,"status":"True","type":"PodScheduled"}]
+memory.max: 268435456
+cpu.max: 50000 100000
+LAST SEEN   TYPE     REASON            OBJECT                  MESSAGE
+5s          Normal   Scheduled         pod/t2-container-only   Successfully assigned default/t2-container-only to w1
+5s          Normal   Pulled            pod/t2-container-only   Container image "nginx:1.29" already present on machine and can be accessed by the pod
+5s          Normal   Created           pod/t2-container-only   Container created
+5s          Normal   Started           pod/t2-container-only   Container started
+5s          Normal   ResizeStarted     pod/t2-container-only   Pod resize started: {"containers":[{"name":"app","resources":{"limits":{"cpu":"200m","memory":"128Mi"},"requests":{"cpu":"100m","memory":"64Mi"}}}],"generation":2}
+4s          Normal   ResizeCompleted   pod/t2-container-only   Pod resize completed: {"containers":[{"name":"app","resources":{"limits":{"cpu":"200m","memory":"128Mi"},"requests":{"cpu":"100m","memory":"64Mi"}}}],"generation":2}
+```

@@ -1,0 +1,2 @@
+Dec 07 20:01:23 cp kubelet[2681]: I1207 20:01:23.524069    2681 server.go:1537] "Using cgroup driver setting received from the CRI runtime" cgroupDriver="systemd"
+Dec 07 20:01:29 cp kubelet[3097]: I1207 20:01:29.389958    3097 server.go:1537] "Using cgroup driver setting received from the CRI runtime" cgroupDriver="systemd"

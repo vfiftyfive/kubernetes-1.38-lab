@@ -1,0 +1,8 @@
+NAME                                          AGE
+deviceclass.resource.k8s.io/gpu.example.com   15s
+
+NAMESPACE   NAME                                                           NODE   DRIVER            POOL   AGE
+            resourceslice.resource.k8s.io/00000-gpu.example.com-w1-lqkhc   w1     gpu.example.com   w1     10s
+            resourceslice.resource.k8s.io/00000-gpu.example.com-w2-fpv5q   w2     gpu.example.com   w2     10s
+            resourceslice.resource.k8s.io/00001-gpu.example.com-w1-fc5x2   w1     gpu.example.com   w1     10s
+            resourceslice.resource.k8s.io/00001-gpu.example.com-w2-hn4ft   w2     gpu.example.com   w2     10s

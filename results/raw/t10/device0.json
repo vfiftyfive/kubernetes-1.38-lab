@@ -1,0 +1,80 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "resource.k8s.io/v1",
+      "kind": "ResourceSlice",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T13:31:31Z",
+        "generateName": "00000-gpu.example.com-w1-",
+        "generation": 1,
+        "name": "00000-gpu.example.com-w1-lqkhc",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "controller": true,
+            "kind": "Node",
+            "name": "w1",
+            "uid": "5a61dfd4-f73e-4959-abde-85886ae00013"
+          }
+        ],
+        "resourceVersion": "3929",
+        "uid": "7da3a35c-2d32-4dcb-b791-1dc2fc2c4b6b"
+      },
+      "spec": {
+        "driver": "gpu.example.com",
+        "nodeName": "w1",
+        "pool": {
+          "generation": 1,
+          "name": "w1",
+          "resourceSliceCount": 2
+        },
+        "sharedCounters": [
+          {
+            "counters": {
+              "compute": {
+                "value": "100"
+              },
+              "memory": {
+                "value": "80Gi"
+              }
+            },
+            "name": "gpu-0-counters"
+          },
+          {
+            "counters": {
+              "compute": {
+                "value": "100"
+              },
+              "memory": {
+                "value": "80Gi"
+              }
+            },
+            "name": "gpu-1-counters"
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "resource.k8s.io/v1",
+      "kind": "ResourceSlice",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T13:31:31Z",
+        "generateName": "00000-gpu.example.com-w2-",
+        "generation": 1,
+        "name": "00000-gpu.example.com-w2-fpv5q",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "controller": true,
+            "kind": "Node",
+            "name": "w2",
+            "uid": "c81b573e-6a66-430a-bf70-95c7194596bf"
+          }
+        ],
+        "resourceVersion": "3927",
+        "uid": "38bb0757-357d-448e-ba7e-ddfee57e106f"
+      },
+      "spec": {
+        "driver": "gpu.example.com",
+        "nodeName": "w2",

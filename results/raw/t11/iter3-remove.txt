@@ -1,0 +1,26 @@
+containers: actor-1
+actor-2
+runtime
+{
+  "kind": "Status",
+  "apiVersion": "v1",
+  "metadata": {},
+  "status": "Failure",
+  "message": "Pod \"worker\" is invalid: spec: Invalid value: \"Burstable\": Pod QOS Class may not change as a result of resizing or adding or removing containers",
+  "reason": "Invalid",
+  "details": {
+    "name": "worker",
+    "kind": "Pod",
+    "causes": [
+      {
+        "reason": "FieldValueInvalid",
+        "message": "Invalid value: \"Burstable\": Pod QOS Class may not change as a result of resizing or adding or removing containers",
+        "field": "spec"
+      }
+    ]
+  },
+  "code": 422
+}
+actor-1
+actor-2
+runtime

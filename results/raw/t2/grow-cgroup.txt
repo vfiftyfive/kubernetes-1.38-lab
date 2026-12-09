@@ -1,0 +1,6 @@
+memory.max: 1073741824
+cpu.max: 200000 100000
+memory.max: 1073741824
+cpu.max: 200000 100000
+memory.max: 1073741824
+cpu.max: 200000 100000

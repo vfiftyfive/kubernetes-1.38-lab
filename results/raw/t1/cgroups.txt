@@ -1,0 +1,23 @@
+## T1 Actual
+
+### QoS
+```
+Burstable
+```
+
+### Pod cgroup
+```
+memory.max: 536870912
+cpu.max: 100000 100000
+memory.current: 8601600
+```
+
+### Container cgroups (memory.max)
+```
+cri-containerd-1d0961658b227109cdfc7cfd716865505851b79e5694d14d0d2a0760f14ec0e7.scope:
+  memory.max: 536870912
+cri-containerd-b9f2467505aea7d9a646fb0cd7e87a09f51d69cc0b4d443a3b702352153e3aab.scope:
+  memory.max: max
+cri-containerd-e0f3a92992277f9f2a94e493d1f838c226dc06cce89a0a86421483350c9ec3e3.scope:
+  memory.max: 536870912
+```

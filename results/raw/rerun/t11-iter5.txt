@@ -1,0 +1,15 @@
+=== iter5 ===
+pod/worker-w2 patched
+patch_rc=0
+actor-1 restart=0 ready=true state={"running":{"startedAt":"2026-12-07T20:25:22Z"}} last={}
+runtime restart=0 ready=true state={"running":{"startedAt":"2026-12-07T20:25:22Z"}} last={}
+LAST SEEN   TYPE     REASON            OBJECT          MESSAGE
+6s          Normal   Scheduled         pod/worker-w2   Successfully assigned default/worker-w2 to w2
+6s          Normal   Pulled            pod/worker-w2   Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+6s          Normal   Created           pod/worker-w2   Container created
+6s          Normal   Started           pod/worker-w2   Container started
+6s          Normal   ResizeStarted     pod/worker-w2   Pod resize started: {"containers":[{"name":"actor-1","resources":{"limits":{"cpu":"100m","memory":"64Mi"},"requests":{"cpu":"100m","memory":"64Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2}
+6s          Normal   Pulled            pod/worker-w2   Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+6s          Normal   Created           pod/worker-w2   Container created
+6s          Normal   Started           pod/worker-w2   Container started
+6s          Normal   ResizeCompleted   pod/worker-w2   Pod resize completed: {"containers":[{"name":"actor-1","resources":{"limits":{"cpu":"100m","memory":"64Mi"},"requests":{"cpu":"100m","memory":"64Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2}

@@ -1,0 +1,12 @@
+### Never policy after 5 min
+```
+PodResizePending=True reason=Deferred msg=Node didn't have enough resource: cpu, requested: 3000, used: 6300, capacity: 8000
+PodReadyToStartContainers=True reason= msg=
+Initialized=True reason= msg=
+Ready=True reason= msg=
+ContainersReady=True reason= msg=
+PodScheduled=True reason= msg=
+NAME       READY   STATUS    RESTARTS   AGE    IP            NODE   NOMINATED NODE   READINESS GATES
+filler     1/1     Running   0          5m2s   10.244.1.20   w1     <none>           <none>
+hi-never   1/1     Running   0          5m2s   10.244.1.21   w1     <none>           <none>
+```

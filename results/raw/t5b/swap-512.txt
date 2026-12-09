@@ -1,0 +1,5 @@
+memory.swap.max: max
+cri-containerd-211cc305ab707c3f70352de366feef11a8fe536b18fe95406c72ee1c17aa3324.scope:
+  memory.swap.max: max
+cri-containerd-46423b795c6996f93d2a63c3fc771ebb13d78239cc1d6d636264ccdb3bcbb318.scope:
+  memory.swap.max: 536870912

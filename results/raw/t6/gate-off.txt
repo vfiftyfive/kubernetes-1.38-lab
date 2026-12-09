@@ -1,0 +1,2 @@
+The Pod "t6-off" is invalid: spec.resources.limits[pids]: Forbidden: requires the PerPodPIDLimit feature gate
+rc=1

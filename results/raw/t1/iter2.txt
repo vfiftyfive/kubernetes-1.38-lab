@@ -1,0 +1,54 @@
+### Iter2 (600Mi) OOM
+```
+agent restart=1 lastState={"terminated":{"containerID":"containerd://e0f3a92992277f9f2a94e493d1f838c226dc06cce89a0a86421483350c9ec3e3","exitCode":137,"finishedAt":"2026-12-07T13:13:24Z","reason":"OOMKilled","startedAt":"2026-12-07T13:12:12Z"}}
+app restart=0 lastState={}
+
+memory.events: low 0
+high 0
+max 25
+oom 1
+oom_kill 5
+oom_group_kill 1
+sock_throttled 0
+memory.current: 8355840
+
+cri-containerd-1d0961658b227109cdfc7cfd716865505851b79e5694d14d0d2a0760f14ec0e7.scope:
+  memory.events: low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+cri-containerd-b9f2467505aea7d9a646fb0cd7e87a09f51d69cc0b4d443a3b702352153e3aab.scope:
+  memory.events: low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+cri-containerd-f4a5d3d4d5ee30898accabe9ca06cd1d865ff305b74c232548d4918c8a94fb6a.scope:
+  memory.events: low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+```
+
+### Events
+```
+LAST SEEN   TYPE     REASON      OBJECT          MESSAGE
+94s         Normal   Scheduled   pod/t1-shared   Successfully assigned default/t1-shared to w1
+93s         Normal   Pulling     pod/t1-shared   Pulling image "nginx:1.29"
+89s         Normal   Pulled      pod/t1-shared   Successfully pulled image "nginx:1.29" in 3.931s (3.931s including waiting). Image size: 62964090 bytes.
+89s         Normal   Created     pod/t1-shared   Container created
+89s         Normal   Started     pod/t1-shared   Container started
+84s         Normal   Pulled      pod/t1-shared   Successfully pulled image "polinux/stress-ng" in 4.91s (4.91s including waiting). Image size: 76126284 bytes.
+12s         Normal   Pulling     pod/t1-shared   Pulling image "polinux/stress-ng"
+11s         Normal   Created     pod/t1-shared   Container created
+11s         Normal   Started     pod/t1-shared   Container started
+11s         Normal   Pulled      pod/t1-shared   Successfully pulled image "polinux/stress-ng" in 554ms (554ms including waiting). Image size: 76126284 bytes.
+```

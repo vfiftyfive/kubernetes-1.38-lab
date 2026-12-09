@@ -1,0 +1,16 @@
+activating
+activating
+Dec 07 14:29:23 cp kubelet[36497]: E1207 14:29:23.493014   36497 kubelet_node_status.go:403] "Error getting the current node from lister" err="node \"cp\" not found"
+Dec 07 14:29:23 cp kubelet[36497]: E1207 14:29:23.594052   36497 kubelet_node_status.go:403] "Error getting the current node from lister" err="node \"cp\" not found"
+Dec 07 14:29:23 cp kubelet[36497]: E1207 14:29:23.694396   36497 kubelet_node_status.go:403] "Error getting the current node from lister" err="node \"cp\" not found"
+Dec 07 14:29:23 cp kubelet[36497]: E1207 14:29:23.795286   36497 kubelet_node_status.go:403] "Error getting the current node from lister" err="node \"cp\" not found"
+Dec 07 14:29:23 cp kubelet[36497]: E1207 14:29:23.895583   36497 kubelet_node_status.go:403] "Error getting the current node from lister" err="node \"cp\" not found"
+Dec 07 14:29:23 cp kubelet[36497]: E1207 14:29:23.996752   36497 kubelet_node_status.go:403] "Error getting the current node from lister" err="node \"cp\" not found"
+Dec 07 14:29:24 cp kubelet[36497]: E1207 14:29:24.097628   36497 kubelet_node_status.go:403] "Error getting the current node from lister" err="node \"cp\" not found"
+Dec 07 14:29:24 cp kubelet[36497]: E1207 14:29:24.198302   36497 kubelet_node_status.go:403] "Error getting the current node from lister" err="node \"cp\" not found"
+Dec 07 14:29:28 cp kubelet[36497]: E1207 14:29:28.183782   36497 remote_runtime.go:666] "ContainerStatus from runtime service failed" err="rpc error: code = NotFound desc = an error occurred when try to find container \"c7a102f2560b041614d02cd52d53f7884cac0291115bb828abc5b05501e8ccbb\": not found" containerID="c7a102f2560b041614d02cd52d53f7884cac0291115bb828abc5b05501e8ccbb"
+Dec 07 14:29:28 cp kubelet[36497]: I1207 14:29:28.183883   36497 pod_container_deletor.go:56] "DeleteContainer returned error" containerID={"Type":"containerd","ID":"c7a102f2560b041614d02cd52d53f7884cac0291115bb828abc5b05501e8ccbb"} err="failed to get container status \"c7a102f2560b041614d02cd52d53f7884cac0291115bb828abc5b05501e8ccbb\": rpc error: code = NotFound desc = an error occurred when try to find container \"c7a102f2560b041614d02cd52d53f7884cac0291115bb828abc5b05501e8ccbb\": not found"
+Dec 07 14:29:51 cp kubelet[37092]: Flag --feature-gates has been deprecated, This parameter should be set via the config file specified by the Kubelet's --config flag. See https://kubernetes.io/docs/tasks/administer-cluster/kubelet-config-file/ for more information.
+Dec 07 14:29:51 cp kubelet[37092]: E1207 14:29:51.365775   37092 run.go:72] "command failed" err="failed to set feature gates from initial flags-based config: unrecognized feature gate: LegacyCgroupDriverFallback"
+Dec 07 14:30:01 cp kubelet[37141]: Flag --feature-gates has been deprecated, This parameter should be set via the config file specified by the Kubelet's --config flag. See https://kubernetes.io/docs/tasks/administer-cluster/kubelet-config-file/ for more information.
+Dec 07 14:30:01 cp kubelet[37141]: E1207 14:30:01.661554   37141 run.go:72] "command failed" err="failed to set feature gates from initial flags-based config: unrecognized feature gate: LegacyCgroupDriverFallback"

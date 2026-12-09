@@ -1,0 +1,20 @@
+run=1
+hi-a phase=Running del= cpu=3
+hi-b phase=Running del= cpu=3
+filler gone
+run=2
+hi-a phase=Running del= cpu=3
+hi-b phase=Running del= cpu=3
+filler gone
+run=3
+hi-a phase=Running del= cpu=3
+hi-b phase=Running del= cpu=3
+filler gone
+run=4
+hi-a phase=Running del= cpu=3
+hi-b phase=Running del= cpu=3
+filler gone
+run=5
+hi-a phase=Running del= cpu=3
+hi-b phase=Running del= cpu=3
+filler gone

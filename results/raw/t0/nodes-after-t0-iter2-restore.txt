@@ -1,0 +1,2 @@
+NAME   STATUS     ROLES           AGE     VERSION        INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION           CONTAINER-RUNTIME
+cp     NotReady   control-plane   2m53s   v1.38.0-rc.0   10.132.0.21   <none>        Ubuntu 24.04.5 LTS   7.0.0-1021-gcp (amd64)   containerd://2.1.9

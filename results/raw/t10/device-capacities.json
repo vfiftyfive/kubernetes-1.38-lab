@@ -1,0 +1,1074 @@
+[
+  {
+    "node": "w1",
+    "devices": []
+  },
+  {
+    "node": "w2",
+    "devices": []
+  },
+  {
+    "node": "w1",
+    "devices": [
+      {
+        "name": "gpu-0-partition-0",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-1",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-2",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-3",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-4",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-5",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-6",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-7",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-full",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "100",
+              "validRange": {
+                "max": "100",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "100"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "80Gi",
+              "validRange": {
+                "max": "80Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "80Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "100"
+              },
+              "memory": {
+                "value": "80Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-partition-0",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-partition-1",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-partition-2",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-partition-3",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-partition-4",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-partition-5",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-partition-6",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-partition-7",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-1-full",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "100",
+              "validRange": {
+                "max": "100",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "100"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "80Gi",
+              "validRange": {
+                "max": "80Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "80Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-1-counters",
+            "counters": {
+              "compute": {
+                "value": "100"
+              },
+              "memory": {
+                "value": "80Gi"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "node": "w2",
+    "devices": [
+      {
+        "name": "gpu-0-partition-0",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-1",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-2",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-3",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-4",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-5",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-6",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-partition-7",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "12",
+              "validRange": {
+                "max": "12",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "12"
+          },
+          "memory": {
+            "requestPolicy": {
+              "default": "10Gi",
+              "validRange": {
+                "max": "10Gi",
+                "min": "1Gi",
+                "step": "1Gi"
+              }
+            },
+            "value": "10Gi"
+          }
+        },
+        "counters": [
+          {
+            "counterSet": "gpu-0-counters",
+            "counters": {
+              "compute": {
+                "value": "12"
+              },
+              "memory": {
+                "value": "10Gi"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "gpu-0-full",
+        "capacity": {
+          "compute": {
+            "requestPolicy": {
+              "default": "100",
+              "validRange": {
+                "max": "100",
+                "min": "1",
+                "step": "1"
+              }
+            },
+            "value": "100"
+          },
+          "memory": {
+            "requestPolicy": {
+              "def

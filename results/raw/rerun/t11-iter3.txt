@@ -1,0 +1,10 @@
+=== t11-iter3 containers ===
+actor-1 restart=0 ready=false state={"terminated":{"containerID":"containerd://f8a27900bc00ae43ee8de88b5613a21cbd98e47de1342210c418d3f9b30575de","exitCode":0,"finishedAt":"2026-12-07T20:24:46Z","reason":"Completed","startedAt":"2026-12-07T20:24:36Z"}} last={}
+runtime restart=0 ready=true state={"running":{"startedAt":"2026-12-07T20:24:35Z"}} last={}
+=== t11-iter3 kubelet ===
+Dec 07 20:24:25 w1 kubelet[23359]:         containerLogMaxWorkers: 1
+Dec 07 20:24:25 w1 kubelet[23359]: I1207 20:24:25.931795   23359 container_log_manager.go:149] "Initializing container log rotate workers" workers=1 monitorPeriod="10s"
+Dec 07 20:24:35 w1 kubelet[23359]: I1207 20:24:35.443927   23359 reconciler_common.go:378] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-7g4hx\" (UniqueName: \"kubernetes.io/projected/c49e8daa-603a-4cc3-8c4d-fe63e2647a91-kube-api-access-7g4hx\") pod \"worker\" (UID: \"c49e8daa-603a-4cc3-8c4d-fe63e2647a91\") " pod="default/worker"
+Dec 07 20:24:36 w1 kubelet[23359]: I1207 20:24:36.214162   23359 pod_startup_latency_tracker.go:145] "Observed pod startup duration" pod="default/worker" podStartSLOduration=1.214146191 podStartE2EDuration="1.214146191s" totalImagesPullingTime="0s" totalInitContainerRuntime="0s" isStatefulPod=false podCreationTimestamp="2026-12-07 20:24:35 +0000 UTC" imagePullSessionsCount=0 imagePullSessionsStartsCount=0 observedRunningTime="2026-12-07 20:24:35.953652318 +0000 UTC m=+10.142400288" watchObservedRunningTime="2026-12-07 20:24:36.214146191 +0000 UTC m=+10.402894151"
+pod/worker patched
+patch_rc=0

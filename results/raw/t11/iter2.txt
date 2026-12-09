@@ -1,0 +1,41 @@
+### Iter2 outcome
+```
+NAME     READY   STATUS    RESTARTS   AGE   IP            NODE   NOMINATED NODE   READINESS GATES
+worker   2/2     Error     0          81s   10.244.1.52   w1     <none>           <none>
+filler   1/1     Running   0          44s   10.244.1.54   w1     <none>           <none>
+PodReadyToStartContainers=True reason= msg=
+Initialized=True reason= msg=
+Ready=True reason= msg=
+ContainersReady=True reason= msg=
+PodScheduled=True reason= msg=
+118s        Normal    Created                   pod/worker                       Container created
+118s        Normal    Pulled                    pod/worker                       Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+118s        Normal    ResizeCompleted           pod/worker                       Pod resize completed: {"containers":[{"name":"actor-1","resources":{"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"500m","memory":"512Mi"}}}],"generation":2}
+118s        Normal    Started                   pod/worker                       Container started
+114s        Normal    Created                   pod/fresh-actor                  Container created
+114s        Normal    Started                   pod/fresh-actor                  Container started
+114s        Normal    Pulled                    pod/fresh-actor                  Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+113s        Normal    Killing                   pod/fresh-actor                  Stopping container actor-1
+113s        Normal    Killing                   pod/worker                       Stopping container actor-1
+82s         Normal    Started                   pod/worker                       Container started
+82s         Normal    Pulled                    pod/worker                       Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+82s         Normal    Created                   pod/worker                       Container created
+80s         Normal    ResizeStarted             pod/worker                       Pod resize started: {"containers":[{"name":"actor-1","resources":{"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"500m","memory":"512Mi"}}}],"generation":2}
+50s         Normal    Pulled                    pod/worker                       Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+50s         Normal    Created                   pod/worker                       Container created
+49s         Normal    ResizeCompleted           pod/worker                       Pod resize completed: {"containers":[{"name":"actor-1","resources":{"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"500m","memory":"512Mi"}}}],"generation":2}
+49s         Normal    Started                   pod/worker                       Container started
+46s         Normal    Pulled                    pod/fresh-actor                  Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+46s         Normal    Started                   pod/fresh-actor                  Container started
+46s         Normal    Created                   pod/fresh-actor                  Container created
+44s         Normal    Started                   pod/filler                       Container started
+44s         Normal    Killing                   pod/fresh-actor                  Stopping container actor-1
+44s         Normal    Created                   pod/filler                       Container created
+44s         Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+40s         Warning   ResizeDeferred            pod/worker                       Pod resize OutOfcpu: {"containers":[{"name":"actor-2","resources":{"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"1","memory":"512Mi"}}},{"name":"actor-1","resources":{"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"500m","memory":"512Mi"}}}],"generation":3,"error":"Node didn't have enough resource: cpu, requested: 1500, used: 6800, capacity: 8000"}
+14s         Normal    ResizeStarted             pod/worker                       Pod resize started: {"containers":[{"name":"actor-2","resources":{"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"1","memory":"512Mi"}}},{"name":"actor-1","resources":{"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"500m","memory":"512Mi"}}}],"generation":3}
+14s         Normal    Pulled                    pod/worker                       Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+14s         Normal    Created                   pod/worker                       Container created
+14s         Normal    Started                   pod/worker                       Container started
+14s         Normal    ResizeCompleted           pod/worker                       Pod resize completed: {"containers":[{"name":"actor-2","resources":{"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"1","memory":"512Mi"}}},{"name":"actor-1","resources":{"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"500m","memory":"512Mi"}}}],"generation":3}
+```

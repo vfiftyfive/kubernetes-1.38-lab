@@ -1,0 +1,2 @@
+Filesystem                Size      Used Available Use% Mounted on
+tmpfs                   512.0M         0    512.0M   0% /cache

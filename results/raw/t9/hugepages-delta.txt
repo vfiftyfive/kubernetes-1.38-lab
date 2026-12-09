@@ -1,0 +1,4 @@
+capacity:
+1Gi
+allocatable:
+960Mi

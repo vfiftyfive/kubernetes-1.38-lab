@@ -1,0 +1,8 @@
+=== iter6 ===
+pod/worker-plr patched
+patch_rc=0
+pod resources {"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"500m","memory":"256Mi"}}
+actor-1 restart=0 ready=true state={"running":{"startedAt":"2026-12-07T20:25:30Z"}} last={}
+runtime restart=0 ready=true state={"running":{"startedAt":"2026-12-07T20:25:29Z"}} last={}
+memory.max: 536870912
+cpu.max: 100000 100000

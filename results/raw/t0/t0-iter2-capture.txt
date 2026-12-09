@@ -1,0 +1,131 @@
+=== config tail ===
+staticPodPath: /etc/kubernetes/manifests
+streamingConnectionIdleTimeout: 0s
+syncFrequency: 0s
+volumeStatsAggPeriod: 0s
+cgroupDriver: systemd
+=== restart ===
+=== is-active ===
+active
+active
+=== journal ===
+Dec 07 13:10:34 cp kubelet[6056]: I1207 13:10:34.439212    6056 eviction_manager.go:227] "Eviction manager: monitoring loop exiting" err="context canceled"
+Dec 07 13:10:34 cp systemd[1]: Stopping kubelet.service - kubelet: The Kubernetes Node Agent...
+Dec 07 13:10:34 cp kubelet[6056]: I1207 13:10:34.440637    6056 reflector.go:665] "Warning: watch ended with error" reflector="object-\"kube-flannel\"/\"kube-flannel-cfg\"" type="*v1.ConfigMap" err="an error on the server (\"unable to decode an event from the watch stream: context canceled\") has prevented the request from succeeding"
+Dec 07 13:10:34 cp kubelet[6056]: I1207 13:10:34.440646    6056 reflector.go:665] "Warning: watch ended with error" reflector="object-\"kube-system\"/\"kube-root-ca.crt\"" type="*v1.ConfigMap" err="an error on the server (\"unable to decode an event from the watch stream: context canceled\") has prevented the request from succeeding"
+Dec 07 13:10:34 cp kubelet[6056]: I1207 13:10:34.440730    6056 server.go:308] "Shutting down pods API server"
+Dec 07 13:10:34 cp systemd[1]: kubelet.service: Deactivated successfully.
+Dec 07 13:10:34 cp systemd[1]: Stopped kubelet.service - kubelet: The Kubernetes Node Agent.
+Dec 07 13:10:34 cp systemd[1]: Started kubelet.service - kubelet: The Kubernetes Node Agent.
+Dec 07 13:10:34 cp (kubelet)[6249]: kubelet.service: Referenced but unset environment variable evaluates to an empty string: KUBELET_EXTRA_ARGS
+Dec 07 13:10:34 cp kubelet[6249]: I1207 13:10:34.502838    6249 server.go:260] "Effective KubeletConfiguration" config=<
+Dec 07 13:10:34 cp kubelet[6249]:         address: 0.0.0.0
+Dec 07 13:10:34 cp kubelet[6249]:         apiVersion: kubelet.config.k8s.io/v1beta1
+Dec 07 13:10:34 cp kubelet[6249]:         authentication:
+Dec 07 13:10:34 cp kubelet[6249]:           anonymous:
+Dec 07 13:10:34 cp kubelet[6249]:             enabled: false
+Dec 07 13:10:34 cp kubelet[6249]:           webhook:
+Dec 07 13:10:34 cp kubelet[6249]:             cacheTTL: 2m0s
+Dec 07 13:10:34 cp kubelet[6249]:             enabled: true
+Dec 07 13:10:34 cp kubelet[6249]:           x509:
+Dec 07 13:10:34 cp kubelet[6249]:             clientCAFile: /etc/kubernetes/pki/ca.crt
+Dec 07 13:10:34 cp kubelet[6249]:         authorization:
+Dec 07 13:10:34 cp kubelet[6249]:           mode: Webhook
+Dec 07 13:10:34 cp kubelet[6249]:           webhook:
+Dec 07 13:10:34 cp kubelet[6249]:             cacheAuthorizedTTL: 5m0s
+Dec 07 13:10:34 cp kubelet[6249]:             cacheUnauthorizedTTL: 30s
+Dec 07 13:10:34 cp kubelet[6249]:         cgroupDriver: systemd
+Dec 07 13:10:34 cp kubelet[6249]:         cgroupsPerQOS: true
+Dec 07 13:10:34 cp kubelet[6249]:         clientCertificateKeyAlgorithm: ECDSA-P256
+Dec 07 13:10:34 cp kubelet[6249]:         clusterDNS:
+Dec 07 13:10:34 cp kubelet[6249]:         - 10.96.0.10
+Dec 07 13:10:34 cp kubelet[6249]:         clusterDomain: cluster.local
+Dec 07 13:10:34 cp kubelet[6249]:         configMapAndSecretChangeDetectionStrategy: Watch
+Dec 07 13:10:34 cp kubelet[6249]:         containerLogMaxFiles: 5
+Dec 07 13:10:34 cp kubelet[6249]:         containerLogMaxSize: 10Mi
+Dec 07 13:10:34 cp kubelet[6249]:         containerLogMaxWorkers: 1
+Dec 07 13:10:34 cp kubelet[6249]:         containerLogMonitorInterval: 10s
+Dec 07 13:10:34 cp kubelet[6249]:         containerRuntimeEndpoint: unix:///var/run/containerd/containerd.sock
+Dec 07 13:10:34 cp kubelet[6249]:         contentType: application/vnd.kubernetes.protobuf
+Dec 07 13:10:34 cp kubelet[6249]:         cpuCFSQuota: true
+Dec 07 13:10:34 cp kubelet[6249]:         cpuCFSQuotaPeriod: 100ms
+Dec 07 13:10:34 cp kubelet[6249]:         cpuManagerPolicy: none
+Dec 07 13:10:34 cp kubelet[6249]:         cpuManagerReconcilePeriod: 10s
+Dec 07 13:10:34 cp kubelet[6249]:         crashLoopBackOff:
+Dec 07 13:10:34 cp kubelet[6249]:           maxContainerRestartPeriod: 5m0s
+Dec 07 13:10:34 cp kubelet[6249]:         enableControllerAttachDetach: true
+Dec 07 13:10:34 cp kubelet[6249]:         enableDebugFlagsHandler: true
+Dec 07 13:10:34 cp kubelet[6249]:         enableDebuggingHandlers: true
+Dec 07 13:10:34 cp kubelet[6249]:         enableProfilingHandler: true
+Dec 07 13:10:34 cp kubelet[6249]:         enableServer: true
+Dec 07 13:10:34 cp kubelet[6249]:         enableSystemLogHandler: true
+Dec 07 13:10:34 cp kubelet[6249]:         enableSystemLogQuery: false
+Dec 07 13:10:34 cp kubelet[6249]:         enforceNodeAllocatable:
+Dec 07 13:10:34 cp kubelet[6249]:         - pods
+Dec 07 13:10:34 cp kubelet[6249]:         eventBurst: 100
+Dec 07 13:10:34 cp kubelet[6249]:         eventRecordQPS: 50
+Dec 07 13:10:34 cp kubelet[6249]:         evictionHard:
+Dec 07 13:10:34 cp kubelet[6249]:           imagefs.available: 15%
+Dec 07 13:10:34 cp kubelet[6249]:           imagefs.inodesFree: 5%
+Dec 07 13:10:34 cp kubelet[6249]:           memory.available: 100Mi
+Dec 07 13:10:34 cp kubelet[6249]:           nodefs.available: 10%
+Dec 07 13:10:34 cp kubelet[6249]:           nodefs.inodesFree: 5%
+Dec 07 13:10:34 cp kubelet[6249]:         evictionPressureTransitionPeriod: 5m0s
+Dec 07 13:10:34 cp kubelet[6249]:         failCgroupV1: true
+Dec 07 13:10:34 cp kubelet[6249]:         failSwapOn: true
+Dec 07 13:10:34 cp kubelet[6249]:         fileCheckFrequency: 20s
+Dec 07 13:10:34 cp kubelet[6249]:         hairpinMode: promiscuous-bridge
+Dec 07 13:10:34 cp kubelet[6249]:         healthzBindAddress: 127.0.0.1
+Dec 07 13:10:34 cp kubelet[6249]:         healthzPort: 10248
+Dec 07 13:10:34 cp kubelet[6249]:         httpCheckFrequency: 20s
+Dec 07 13:10:34 cp kubelet[6249]:         imageGCHighThresholdPercent: 85
+Dec 07 13:10:34 cp kubelet[6249]:         imageGCLowThresholdPercent: 80
+Dec 07 13:10:34 cp kubelet[6249]:         imageMaximumGCAge: 0s
+Dec 07 13:10:34 cp kubelet[6249]:         imageMinimumGCAge: 2m0s
+Dec 07 13:10:34 cp kubelet[6249]:         imagePullCredentialsVerificationPolicy: NeverVerifyPreloadedImages
+Dec 07 13:10:34 cp kubelet[6249]:         iptablesDropBit: 15
+Dec 07 13:10:34 cp kubelet[6249]:         iptablesMasqueradeBit: 14
+Dec 07 13:10:34 cp kubelet[6249]:         kind: KubeletConfiguration
+Dec 07 13:10:34 cp kubelet[6249]:         kubeAPIBurst: 100
+Dec 07 13:10:34 cp kubelet[6249]:         kubeAPIQPS: 50
+Dec 07 13:10:34 cp kubelet[6249]:         localStorageCapacityIsolation: true
+Dec 07 13:10:34 cp kubelet[6249]:         logging:
+Dec 07 13:10:34 cp kubelet[6249]:           flushFrequency: 5s
+Dec 07 13:10:34 cp kubelet[6249]:           format: text
+Dec 07 13:10:34 cp kubelet[6249]:           options:
+Dec 07 13:10:34 cp kubelet[6249]:             json:
+Dec 07 13:10:34 cp kubelet[6249]:               infoBufferSize: "0"
+Dec 07 13:10:34 cp kubelet[6249]:             text:
+Dec 07 13:10:34 cp kubelet[6249]:               infoBufferSize: "0"
+Dec 07 13:10:34 cp kubelet[6249]:           verbosity: 0
+Dec 07 13:10:34 cp kubelet[6249]:         makeIPTablesUtilChains: true
+Dec 07 13:10:34 cp kubelet[6249]:         maxOpenFiles: 1000000
+Dec 07 13:10:34 cp kubelet[6249]:         maxPods: 110
+Dec 07 13:10:34 cp kubelet[6249]:         memoryManagerPolicy: None
+Dec 07 13:10:34 cp kubelet[6249]:         memoryReservationPolicy: None
+Dec 07 13:10:34 cp kubelet[6249]:         memorySwap: {}
+Dec 07 13:10:34 cp kubelet[6249]:         mergeDefaultEvictionSettings: false
+Dec 07 13:10:34 cp kubelet[6249]:         nodeLeaseDurationSeconds: 40
+Dec 07 13:10:34 cp kubelet[6249]:         nodeStatusMaxImages: 50
+Dec 07 13:10:34 cp kubelet[6249]:         nodeStatusReportFrequency: 5m0s
+Dec 07 13:10:34 cp kubelet[6249]:         nodeStatusUpdateFrequency: 10s
+Dec 07 13:10:34 cp kubelet[6249]:         oomScoreAdj: -999
+Dec 07 13:10:34 cp kubelet[6249]:         podLogsDir: /var/log/pods
+Dec 07 13:10:34 cp kubelet[6249]:         podPidsLimit: -1
+Dec 07 13:10:34 cp kubelet[6249]:         port: 10250
+Dec 07 13:10:34 cp kubelet[6249]:         registerNode: true
+Dec 07 13:10:34 cp kubelet[6249]:         registryBurst: 10
+Dec 07 13:10:34 cp kubelet[6249]:         registryPullQPS: 5
+Dec 07 13:10:34 cp kubelet[6249]:         resolvConf: /run/systemd/resolve/resolv.conf
+Dec 07 13:10:34 cp kubelet[6249]:         rotateCertificates: true
+Dec 07 13:10:34 cp kubelet[6249]:         runtimeRequestTimeout: 2m0s
+Dec 07 13:10:34 cp kubelet[6249]:         seccompDefault: false
+Dec 07 13:10:34 cp kubelet[6249]:         serializeImagePulls: true
+Dec 07 13:10:34 cp kubelet[6249]:         serverCertificateKeyAlgorithm: ECDSA-P256
+Dec 07 13:10:34 cp kubelet[6249]:         shutdownGracePeriod: 0s
+Dec 07 13:10:34 cp kubelet[6249]:         shutdownGracePeriodCriticalPods: 0s
+Dec 07 13:10:34 cp kubelet[6249]:         staticPodPath: /etc/kubernetes/manifests
+Dec 07 13:10:34 cp kubelet[6249]:         streamingConnectionIdleTimeout: 4h0m0s
+Dec 07 13:10:34 cp kubelet[6249]:         syncFrequency: 1m0s
+Dec 07 13:10:34 cp kubelet[6249]:         topologyManagerPolicy: none
+Dec 07 13:10:34 cp kubelet[6249]:         topologyManagerScope: container

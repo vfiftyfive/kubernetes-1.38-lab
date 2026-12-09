@@ -1,0 +1,2 @@
+The Pod "t6-req" is invalid: spec.resources.requests[pids]: Forbidden: pids may only be specified in limits, not requests
+rc=1

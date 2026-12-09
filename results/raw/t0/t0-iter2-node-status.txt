@@ -1,0 +1,1 @@
+Ready=True reason=KubeletReady msg=kubelet is posting ready status

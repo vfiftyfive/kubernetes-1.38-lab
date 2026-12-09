@@ -1,0 +1,7 @@
+.kube/
+.tools/
+logs/
+state/
+*.tar.gz
+*.sha256
+__pycache__/

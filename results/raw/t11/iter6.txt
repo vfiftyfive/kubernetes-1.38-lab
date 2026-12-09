@@ -1,0 +1,10 @@
+pod/worker-plr patched
+{"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"500m","memory":"256Mi"}}
+actor-1
+runtime
+PodResizeInProgress=True reason= msg=
+PodReadyToStartContainers=True reason= msg=
+Initialized=True reason= msg=
+Ready=False reason=ContainersNotReady msg=containers with unready status: [actor-1]
+ContainersReady=False reason=ContainersNotReady msg=containers with unready status: [actor-1]
+PodScheduled=True reason= msg=

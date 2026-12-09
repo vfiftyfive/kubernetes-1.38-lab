@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: t1-shared
+  labels:
+    lab: t1
+spec:
+  nodeSelector:
+    kubernetes.io/hostname: w1
+  resources:
+    requests:
+      cpu: "500m"
+      memory: "256Mi"
+    limits:
+      cpu: "1"
+      memory: "512Mi"
+  containers:
+  - name: app
+    image: nginx:1.29
+  - name: agent
+    image: polinux/stress-ng
+    command: ["sleep", "infinity"]

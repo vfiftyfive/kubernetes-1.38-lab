@@ -1,0 +1,5 @@
+run=1 filler_m=5500 first=hi-b ms=309
+run=2 filler_m=5500 first=hi-a ms=325
+run=3 filler_m=5500 first=hi-a ms=316
+run=4 filler_m=5500 first=hi-a ms=584
+run=5 filler_m=5500 first=hi-a ms=323

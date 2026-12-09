@@ -1,0 +1,24 @@
+### Shrink memory conditions
+```
+PodResizeInProgress=True reason= msg=
+PodReadyToStartContainers=True reason= msg=
+Initialized=True reason= msg=
+Ready=True reason= msg=
+ContainersReady=True reason= msg=
+PodScheduled=True reason= msg=
+61s         Normal    ResizeCompleted   pod/t1-shared   Pod resize completed: {"containers":[{"name":"app","resources":{}},{"name":"agent","resources":{}}],"generation":2}
+56s         Normal    Killing           pod/t1-shared   Stopping container app
+56s         Normal    Killing           pod/t1-shared   Stopping container agent
+25s         Normal    Scheduled         pod/t1-shared   Successfully assigned default/t1-shared to w1
+24s         Normal    Pulled            pod/t1-shared   Container image "nginx:1.29" already present on machine and can be accessed by the pod
+24s         Normal    Created           pod/t1-shared   Container created
+24s         Normal    Started           pod/t1-shared   Container started
+24s         Normal    Pulling           pod/t1-shared   Pulling image "polinux/stress-ng"
+24s         Normal    Pulled            pod/t1-shared   Successfully pulled image "polinux/stress-ng" in 556ms (556ms including waiting). Image size: 76126284 bytes.
+24s         Normal    Created           pod/t1-shared   Container created
+24s         Normal    Started           pod/t1-shared   Container started
+23s         Normal    ResizeStarted     pod/t1-shared   Pod resize started: {"containers":[{"name":"app","resources":{}},{"name":"agent","resources":{}}],"generation":2}
+23s         Normal    ResizeCompleted   pod/t1-shared   Pod resize completed: {"containers":[{"name":"app","resources":{}},{"name":"agent","resources":{}}],"generation":2}
+10s         Normal    ResizeStarted     pod/t1-shared   Pod resize started: {"containers":[{"name":"app","resources":{}},{"name":"agent","resources":{}}],"generation":3}
+10s         Warning   ResizeError       pod/t1-shared   Pod resize error: {"containers":[{"name":"app","resources":{}},{"name":"agent","resources":{}}],"generation":3,"error":"cannot decrease memory limits: [attempting to set pod memory limit (268435456) below current usage (328556544), attempting to set container \"agent\" memory limit (268435456) below current usage (320356352)]"}
+```

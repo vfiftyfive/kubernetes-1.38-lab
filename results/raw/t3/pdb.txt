@@ -1,0 +1,70 @@
+### PDB outcome after 90s
+```
+NAME   READY   STATUS    RESTARTS   AGE   IP            NODE   NOMINATED NODE   READINESS GATES
+hi     1/1     Running   0          91s   10.244.1.26   w1     <none>           <none>
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"policy/v1","kind":"PodDisruptionBudget","metadata":{"annotations":{},"name":"filler-pdb","namespace":"default"},"spec":{"minAvailable":1,"selector":{"matchLabels":{"app":"filler-pdb"}}}}
+  creationTimestamp: "2026-12-07T13:25:08Z"
+  generation: 1
+  name: filler-pdb
+  namespace: default
+  resourceVersion: "3162"
+  uid: 6080881f-a3a9-4bf3-bd8f-bc1b15002d97
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: filler-pdb
+status:
+  conditions:
+  - lastTransitionTime: "2026-12-07T13:25:08Z"
+    message: ""
+    observedGeneration: 1
+    reason: InsufficientPods
+    status: "False"
+    type: DisruptionAllowed
+  currentHealthy: 0
+  desiredHealthy: 1
+  disruptionsAllowed: 0
+  expectedPods: 0
+  observedGeneration: 1
+PodReadyToStartContainers=True reason= msg=
+Initialized=True reason= msg=
+Ready=True reason= msg=
+ContainersReady=True reason= msg=
+PodScheduled=True reason= msg=
+default        7m53s       Normal    Killing                   pod/hi                           Stopping container app
+default        7m49s       Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        7m48s       Normal    Created                   pod/filler                       Container created
+default        7m48s       Warning   FailedScheduling          pod/hi-never                     0/1 nodes are available: 1 Insufficient cpu. preemption: not eligible due to preemptionPolicy=Never.
+default        7m48s       Normal    Started                   pod/filler                       Container started
+default        7m48s       Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        2m47s       Normal    Killing                   pod/filler                       Stopping container pause
+default        2m43s       Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        2m42s       Normal    Started                   pod/filler                       Container started
+default        2m42s       Normal    Created                   pod/filler                       Container created
+default        2m42s       Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        2m41s       Normal    Preempted                 pod/filler                       Preempted by pod d2ef9196-8e2b-4c5b-a552-af1cdc052014 on node w1
+default        2m41s       Warning   FailedScheduling          pod/hi-b                         0/1 nodes are available: 1 Insufficient cpu. preemption: not eligible due to preemptionPolicy=Never.
+default        2m41s       Normal    Killing                   pod/filler                       Stopping container pause
+default        2m41s       Warning   FailedScheduling          pod/hi-a                         0/1 nodes are available: 1 Insufficient cpu. preemption: found potential victims for pod resize on node w1, preempting 1 victims
+default        92s         Normal    Scheduled                 pod/hi                           Successfully assigned default/hi to w1
+default        92s         Normal    Created                   pod/hi                           Container created
+default        92s         Normal    Created                   pod/filler                       Container created
+default        92s         Normal    Started                   pod/filler                       Container started
+default        92s         Normal    Started                   pod/hi                           Container started
+default        92s         Normal    Pulled                    pod/filler                       Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        92s         Normal    Scheduled                 pod/filler                       Successfully assigned default/filler to w1
+default        92s         Normal    Pulled                    pod/hi                           Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+default        91s         Normal    Killing                   pod/filler                       Stopping container pause
+default        91s         Normal    Preempted                 pod/filler                       Preempted by pod 70293692-5081-4a0d-922a-91af248fd6a7 on node w1
+default        91s         Warning   ResizeDeferred            pod/hi                           Pod resize OutOfcpu: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2,"error":"Node didn't have enough resource: cpu, requested: 3000, used: 6300, capacity: 8000"}
+default        91s         Warning   FailedScheduling          pod/hi                           0/1 nodes are available: 1 Insufficient cpu. preemption: found potential victims for pod resize on node w1, preempting 1 victims
+default        91s         Normal    ResizeStarted             pod/hi                           Pod resize started: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        91s         Normal    ResizeCompleted           pod/hi                           Pod resize completed: {"containers":[{"name":"app","resources":{"limits":{"cpu":"3","memory":"128Mi"},"requests":{"cpu":"3","memory":"128Mi"}}}],"generation":2}
+default        90s         Normal    NoPods                    poddisruptionbudget/filler-pdb   No matching pods found
+```

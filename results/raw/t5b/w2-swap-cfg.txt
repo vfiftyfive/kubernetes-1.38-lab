@@ -1,0 +1,4 @@
+memorySwap:
+  swapBehavior: LimitedSwap
+nodeStatusReportFrequency: 0s
+failSwapOn: false

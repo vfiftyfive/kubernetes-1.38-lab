@@ -1,0 +1,7 @@
+Events:
+  Type    Reason     Age   From               Message
+  ----    ------     ----  ----               -------
+  Normal  Scheduled  21s   default-scheduler  Successfully assigned default/dra-overflow2 to w1
+  Normal  Pulled     20s   kubelet            spec.containers{ctr}: Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+  Normal  Created    20s   kubelet            spec.containers{ctr}: Container created
+  Normal  Started    20s   kubelet            spec.containers{ctr}: Container started

@@ -1,0 +1,3 @@
+http=500
+checkpoint_ms=37
+checkpointing of default/ckpt-target/actor-1 failed (rpc error: code = Unknown desc = CRIU binary not found or too old (<31600). Failed to checkpoint container "42ab00dcbe3d2426b7e4e3fa4780b759b815dc693cb32e9efe18ad07f2d4f84f": failed to check for criu version: exec: "criu": executable file not found in $PATH)CRIU not available on Ubuntu 24.04 GCE image; ContainerCheckpoint returns rpc error needing criu >=31600

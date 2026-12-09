@@ -1,0 +1,10 @@
+               total        used        free      shared  buff/cache   available
+Mem:     33646891008  1035366400 31345352704     1433600  1677742080 32611524608
+Swap:     8589930496           0  8589930496
+NAME      TYPE       SIZE USED PRIO
+/swapfile file 8589930496    0   -1
+MemTotal:       32858292 kB
+MemFree:        30610696 kB
+MemAvailable:   31847192 kB
+Buffers:           38416 kB
+Cached:          1531592 kB

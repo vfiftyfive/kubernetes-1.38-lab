@@ -1,0 +1,7 @@
+### Shrink CPU
+```
+cpu.max: 100000 100000
+agent restart=0
+app restart=0
+{"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"500m","memory":"512Mi"}}
+```

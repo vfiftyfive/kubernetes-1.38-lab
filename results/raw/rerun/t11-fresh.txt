@@ -1,0 +1,11 @@
+warmup fresh_ms=875
+1 fresh_ms=981
+2 fresh_ms=849
+3 fresh_ms=896
+4 fresh_ms=989
+5 fresh_ms=1022
+6 fresh_ms=869
+7 fresh_ms=863
+8 fresh_ms=977
+9 fresh_ms=965
+10 fresh_ms=859

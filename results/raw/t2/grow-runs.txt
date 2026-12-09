@@ -1,0 +1,6 @@
+run=1 pod/t1-shared patched
+done_ms=263 via=event mem=512Mi
+run=2 pod/t1-shared patched
+done_ms=517 mem=1Gi
+run=3 pod/t1-shared patched
+done_ms=512 mem=1Gi

@@ -1,0 +1,1 @@
+The Pod "worker" is invalid: spec: Invalid value: "Burstable": Pod QOS Class may not change as a result of resizing or adding or removing containers

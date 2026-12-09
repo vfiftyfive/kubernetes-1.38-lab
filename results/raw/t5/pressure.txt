@@ -1,0 +1,55 @@
+=== pressure s1 vm-bytes=1300M ===
+memory.swap.current: 0
+memory.current: 663552
+memory.events: low 0
+high 0
+max 21
+oom 1
+oom_kill 5
+oom_group_kill 1
+sock_throttled 0
+app restart=1
+=== pressure s2 vm-bytes=1300M ===
+memory.swap.current: 0
+memory.current: 835584
+memory.events: low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+app restart=0
+=== pressure s3 vm-bytes=1300M ===
+memory.swap.current: 0
+memory.current: 647168
+memory.events: low 0
+high 0
+max 228
+oom 1
+oom_kill 5
+oom_group_kill 1
+sock_throttled 0
+app restart=1
+=== pressure s4 vm-bytes=800M ===
+memory.swap.current: 0
+memory.current: 651264
+memory.events: low 0
+high 0
+max 24
+oom 1
+oom_kill 5
+oom_group_kill 1
+sock_throttled 0
+app restart=1
+=== pressure s5 vm-bytes=1300M ===
+memory.swap.current: 0
+memory.current: 827392
+memory.events: low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+app restart=0

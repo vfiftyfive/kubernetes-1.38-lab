@@ -1,0 +1,16 @@
+The Pod "worker-plr" is invalid: 
+* spec.resources.requests[cpu]: Invalid value: "500m": must be greater than or equal to aggregate container requests of 2
+* spec.resources.requests[memory]: Invalid value: "256Mi": must be greater than or equal to aggregate container requests of 1Gi
+* spec.resources.containers[0][memory].limits: Invalid value: "1Gi": must be less than or equal to pod limits of 512Mi
+* spec.resources.containers[0][cpu].limits: Invalid value: "2": must be less than or equal to pod limits of 1
+rc=1
+runtime restart=0
+{"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"500m","memory":"256Mi"}}
+2m4s        Normal   Created           pod/worker-plr   Container created
+2m4s        Normal   Started           pod/worker-plr   Container started
+2m4s        Normal   ResizeCompleted   pod/worker-plr   Pod resize completed: {"containers":[{"name":"actor-1","resources":{"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"500m","memory":"256Mi"}}},{"name":"runtime","resources":{}}],"generation":2}
+112s        Normal   Killing           pod/worker-plr   Stopping container actor-1
+112s        Normal   Killing           pod/worker-plr   Stopping container runtime
+6s          Normal   Pulled            pod/worker-plr   Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+6s          Normal   Created           pod/worker-plr   Container created
+5s          Normal   Started           pod/worker-plr   Container started

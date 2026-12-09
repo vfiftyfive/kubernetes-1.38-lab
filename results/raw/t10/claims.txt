@@ -1,0 +1,191 @@
+### Claims status
+```
+NAME       STATE                AGE
+fit-1      allocated,reserved   31s
+fit-2      allocated,reserved   31s
+fit-3      allocated,reserved   31s
+overflow   allocated,reserved   31s
+== fit-1 ==
+{"allocationTimestamp":"2026-12-07T13:31:43Z","devices":{"results":[{"consumedCapacity":{"compute":"12","memory":"10Gi"},"device":"gpu-0-partition-0","driver":"gpu.example.com","pool":"w1","request":"gpu","shareID":"4b619ec9-66a1-4121-a443-40f5b6d49462"}]},"nodeSelector":{"nodeSelectorTerms":[{"matchFields":[{"key":"metadata.name","operator":"In","values":["w1"]}]}]}}
+{
+  "allocation": {
+    "allocationTimestamp": "2026-12-07T13:31:43Z",
+    "devices": {
+      "results": [
+        {
+          "consumedCapacity": {
+            "compute": "12",
+            "memory": "10Gi"
+          },
+          "device": "gpu-0-partition-0",
+          "driver": "gpu.example.com",
+          "pool": "w1",
+          "request": "gpu",
+          "shareID": "4b619ec9-66a1-4121-a443-40f5b6d49462"
+        }
+      ]
+    },
+    "nodeSelector": {
+      "nodeSelectorTerms": [
+        {
+          "matchFields": [
+            {
+              "key": "metadata.name",
+              "operator": "In",
+              "values": [
+                "w1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reservedFor": [
+    {
+      "name": "dra-fit-1",
+      "resource": "pods",
+      "uid": "6362ed18-d4c5-43cc-b284-af3dad39f40f"
+    }
+== fit-2 ==
+{"allocationTimestamp":"2026-12-07T13:31:44Z","devices":{"results":[{"consumedCapacity":{"compute":"12","memory":"10Gi"},"device":"gpu-0-partition-1","driver":"gpu.example.com","pool":"w1","request":"gpu","shareID":"47a3815d-7f5d-4944-99f0-7d1e5813c3c4"}]},"nodeSelector":{"nodeSelectorTerms":[{"matchFields":[{"key":"metadata.name","operator":"In","values":["w1"]}]}]}}
+{
+  "allocation": {
+    "allocationTimestamp": "2026-12-07T13:31:44Z",
+    "devices": {
+      "results": [
+        {
+          "consumedCapacity": {
+            "compute": "12",
+            "memory": "10Gi"
+          },
+          "device": "gpu-0-partition-1",
+          "driver": "gpu.example.com",
+          "pool": "w1",
+          "request": "gpu",
+          "shareID": "47a3815d-7f5d-4944-99f0-7d1e5813c3c4"
+        }
+      ]
+    },
+    "nodeSelector": {
+      "nodeSelectorTerms": [
+        {
+          "matchFields": [
+            {
+              "key": "metadata.name",
+              "operator": "In",
+              "values": [
+                "w1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reservedFor": [
+    {
+      "name": "dra-fit-2",
+      "resource": "pods",
+      "uid": "b32a2a2b-0749-4762-881a-35923c705d07"
+    }
+== fit-3 ==
+{"allocationTimestamp":"2026-12-07T13:31:44Z","devices":{"results":[{"consumedCapacity":{"compute":"12","memory":"10Gi"},"device":"gpu-0-partition-2","driver":"gpu.example.com","pool":"w1","request":"gpu","shareID":"eb2cd660-5b4c-4971-957c-2d1f25e896d1"}]},"nodeSelector":{"nodeSelectorTerms":[{"matchFields":[{"key":"metadata.name","operator":"In","values":["w1"]}]}]}}
+{
+  "allocation": {
+    "allocationTimestamp": "2026-12-07T13:31:44Z",
+    "devices": {
+      "results": [
+        {
+          "consumedCapacity": {
+            "compute": "12",
+            "memory": "10Gi"
+          },
+          "device": "gpu-0-partition-2",
+          "driver": "gpu.example.com",
+          "pool": "w1",
+          "request": "gpu",
+          "shareID": "eb2cd660-5b4c-4971-957c-2d1f25e896d1"
+        }
+      ]
+    },
+    "nodeSelector": {
+      "nodeSelectorTerms": [
+        {
+          "matchFields": [
+            {
+              "key": "metadata.name",
+              "operator": "In",
+              "values": [
+                "w1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reservedFor": [
+    {
+      "name": "dra-fit-3",
+      "resource": "pods",
+      "uid": "97216ad2-0bb2-4641-a7ed-6fb75a9f0ef0"
+    }
+== overflow ==
+{"allocationTimestamp":"2026-12-07T13:31:44Z","devices":{"results":[{"consumedCapacity":{"compute":"100","memory":"64Gi"},"device":"gpu-1-full","driver":"gpu.example.com","pool":"w1","request":"gpu","shareID":"15f0528b-08bd-416d-ad60-47b75229d8a7"}]},"nodeSelector":{"nodeSelectorTerms":[{"matchFields":[{"key":"metadata.name","operator":"In","values":["w1"]}]}]}}
+{
+  "allocation": {
+    "allocationTimestamp": "2026-12-07T13:31:44Z",
+    "devices": {
+      "results": [
+        {
+          "consumedCapacity": {
+            "compute": "100",
+            "memory": "64Gi"
+          },
+          "device": "gpu-1-full",
+          "driver": "gpu.example.com",
+          "pool": "w1",
+          "request": "gpu",
+          "shareID": "15f0528b-08bd-416d-ad60-47b75229d8a7"
+        }
+      ]
+    },
+    "nodeSelector": {
+      "nodeSelectorTerms": [
+        {
+          "matchFields": [
+            {
+              "key": "metadata.name",
+              "operator": "In",
+              "values": [
+                "w1"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reservedFor": [
+    {
+      "name": "dra-overflow",
+      "resource": "pods",
+      "uid": "a502ff40-5aa1-44b1-9756-7c79f95e27c7"
+    }
+```
+### Pods
+```
+NAME           READY   STATUS    RESTARTS   AGE   IP            NODE   NOMINATED NODE   READINESS GATES
+dra-fit-1      1/1     Running   0          36s   10.244.1.28   w1     <none>           <none>
+dra-fit-2      1/1     Running   0          35s   10.244.1.29   w1     <none>           <none>
+dra-fit-3      1/1     Running   0          35s   10.244.1.30   w1     <none>           <none>
+dra-overflow   1/1     Running   0          35s   10.244.1.31   w1     <none>           <none>
+Events:
+  Type    Reason     Age   From               Message
+  ----    ------     ----  ----               -------
+  Normal  Scheduled  35s   default-scheduler  Successfully assigned default/dra-overflow to w1
+  Normal  Pulled     35s   kubelet            spec.containers{ctr}: Container image "registry.k8s.io/pause:3.10" already present on machine and can be accessed by the pod
+  Normal  Created    35s   kubelet            spec.containers{ctr}: Container created
+  Normal  Started    35s   kubelet            spec.containers{ctr}: Container started
+```

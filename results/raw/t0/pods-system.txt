@@ -1,0 +1,13 @@
+NAMESPACE      NAME                         READY   STATUS              RESTARTS   AGE     IP            NODE   NOMINATED NODE   READINESS GATES
+kube-flannel   kube-flannel-ds-267hc        1/1     Running             0          63s     10.132.0.21   cp     <none>           <none>
+kube-flannel   kube-flannel-ds-gjkvb        1/1     Running             0          63s     10.132.0.23   w2     <none>           <none>
+kube-flannel   kube-flannel-ds-zh9h5        1/1     Running             0          63s     10.132.0.22   w1     <none>           <none>
+kube-system    coredns-5bd47d7fd4-cqzkk     0/1     ContainerCreating   0          3m58s   <none>        w2     <none>           <none>
+kube-system    coredns-5bd47d7fd4-nbldl     0/1     ContainerCreating   0          3m58s   <none>        w2     <none>           <none>
+kube-system    etcd-cp                      1/1     Running             0          4m7s    10.132.0.21   cp     <none>           <none>
+kube-system    kube-apiserver-cp            1/1     Running             0          4m7s    10.132.0.21   cp     <none>           <none>
+kube-system    kube-controller-manager-cp   1/1     Running             0          4m7s    10.132.0.21   cp     <none>           <none>
+kube-system    kube-proxy-85bn5             1/1     Running             0          65s     10.132.0.23   w2     <none>           <none>
+kube-system    kube-proxy-ptw5l             1/1     Running             0          3m58s   10.132.0.21   cp     <none>           <none>
+kube-system    kube-proxy-zt4bz             1/1     Running             0          69s     10.132.0.22   w1     <none>           <none>
+kube-system    kube-scheduler-cp            1/1     Running             0          4m7s    10.132.0.21   cp     <none>           <none>

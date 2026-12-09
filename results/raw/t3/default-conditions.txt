@@ -1,0 +1,15 @@
+PodReadyToStartContainers=True reason=
+Initialized=True reason=
+Ready=True reason=
+ContainersReady=True reason=
+PodScheduled=True reason=
+PodReadyToStartContainers=True reason=
+Initialized=True reason=
+Ready=True reason=
+ContainersReady=True reason=
+PodScheduled=True reason=
+PodReadyToStartContainers=True reason=
+Initialized=True reason=
+Ready=True reason=
+ContainersReady=True reason=
+PodScheduled=True reason=

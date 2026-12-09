@@ -1,0 +1,2 @@
+NAME             READY   STATUS    RESTARTS   AGE   IP       NODE     NOMINATED NODE   READINESS GATES
+dra-impossible   0/1     Pending   0          15s   <none>   <none>   <none>           <none>

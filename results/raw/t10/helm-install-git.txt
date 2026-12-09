@@ -1,0 +1,7 @@
+Release "dra-example-driver" does not exist. Installing it now.
+NAME: dra-example-driver
+LAST DEPLOYED: Mon Dec  7 14:31:24 2026
+NAMESPACE: dra-example
+STATUS: deployed
+REVISION: 1
+TEST SUITE: None

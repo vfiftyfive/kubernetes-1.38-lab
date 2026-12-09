@@ -1,0 +1,33 @@
+=== iter2 ===
+pod/worker patched
+patch_rc=0
+actor-big restart=0 ready=true state={"running":{"startedAt":"2026-12-07T20:25:00Z"}} last={}
+runtime restart=0 ready=true state={"running":{"startedAt":"2026-12-07T20:24:58Z"}} last={}
+filler gone
+PodReadyToStartContainers=True reason= msg=
+Initialized=True reason= msg=
+Ready=True reason= msg=
+ContainersReady=True reason= msg=
+PodScheduled=True reason= msg=
+43s         Normal    Created            pod/worker   Container created
+43s         Normal    Started            pod/worker   Container started
+43s         Normal    ResizeCompleted    pod/worker   Pod resize completed: {"containers":[{"name":"actor-1","resources":{"limits":{"cpu":"1","memory":"1Gi"},"requests":{"cpu":"500m","memory":"512Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2}
+33s         Normal    ResizeCompleted    pod/worker   Pod resize completed: {"containers":[{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":3}
+33s         Normal    ResizeStarted      pod/worker   Pod resize started: {"containers":[{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":3}
+23s         Normal    Killing            pod/worker   Stopping container runtime
+21s         Normal    Pulled             pod/worker   Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+21s         Normal    Created            pod/worker   Container created
+21s         Normal    Started            pod/worker   Container started
+21s         Warning   ResizeDeferred     pod/worker   Pod resize OutOfcpu: {"containers":[{"name":"actor-big","resources":{"limits":{"cpu":"3","memory":"256Mi"},"requests":{"cpu":"3","memory":"256Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2,"error":"Node didn't have enough resource: cpu, requested: 3250, used: 6600, capacity: 8000"}
+19s         Normal    ResizeStarted      pod/worker   Pod resize started: {"containers":[{"name":"actor-big","resources":{"limits":{"cpu":"3","memory":"256Mi"},"requests":{"cpu":"3","memory":"256Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2}
+19s         Normal    Pulled             pod/worker   Container image "python:3.13-slim" already present on machine and can be accessed by the pod
+19s         Normal    Created            pod/worker   Container created
+19s         Normal    Started            pod/worker   Container started
+19s         Normal    ResizeCompleted    pod/worker   Pod resize completed: {"containers":[{"name":"actor-big","resources":{"limits":{"cpu":"3","memory":"256Mi"},"requests":{"cpu":"3","memory":"256Mi"}}},{"name":"runtime","resources":{"limits":{"cpu":"500m","memory":"512Mi"},"requests":{"cpu":"250m","memory":"256Mi"}}}],"generation":2}
+Dec 07 20:24:25 w1 kubelet[23359]:         containerLogMaxWorkers: 1
+Dec 07 20:24:25 w1 kubelet[23359]: I1207 20:24:25.931795   23359 container_log_manager.go:149] "Initializing container log rotate workers" workers=1 monitorPeriod="10s"
+Dec 07 20:24:35 w1 kubelet[23359]: I1207 20:24:35.443927   23359 reconciler_common.go:378] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-7g4hx\" (UniqueName: \"kubernetes.io/projected/c49e8daa-603a-4cc3-8c4d-fe63e2647a91-kube-api-access-7g4hx\") pod \"worker\" (UID: \"c49e8daa-603a-4cc3-8c4d-fe63e2647a91\") " pod="default/worker"
+Dec 07 20:24:36 w1 kubelet[23359]: I1207 20:24:36.214162   23359 pod_startup_latency_tracker.go:145] "Observed pod startup duration" pod="default/worker" podStartSLOduration=1.214146191 podStartE2EDuration="1.214146191s" totalImagesPullingTime="0s" totalInitContainerRuntime="0s" isStatefulPod=false podCreationTimestamp="2026-12-07 20:24:35 +0000 UTC" imagePullSessionsCount=0 imagePullSessionsStartsCount=0 observedRunningTime="2026-12-07 20:24:35.953652318 +0000 UTC m=+10.142400288" watchObservedRunningTime="2026-12-07 20:24:36.214146191 +0000 UTC m=+10.402894151"
+Dec 07 20:24:57 w1 kubelet[23359]: I1207 20:24:57.668260   23359 reconciler_common.go:378] "operationExecutor.VerifyControllerAttachedVolume started for volume \"kube-api-access-vgrfb\" (UniqueName: \"kubernetes.io/projected/0d7444a9-6c9c-47aa-8c62-39babc12aa36-kube-api-access-vgrfb\") pod \"worker\" (UID: \"0d7444a9-6c9c-47aa-8c62-39babc12aa36\") " pod="default/worker"
+Dec 07 20:24:58 w1 kubelet[23359]: I1207 20:24:58.235381   23359 pod_startup_latency_tracker.go:145] "Observed pod startup duration" pod="default/worker" podStartSLOduration=1.2353657359999999 podStartE2EDuration="1.235365736s" totalImagesPullingTime="0s" totalInitContainerRuntime="0s" isStatefulPod=false podCreationTimestamp="2026-12-07 20:24:57 +0000 UTC" imagePullSessionsCount=0 imagePullSessionsStartsCount=0 observedRunningTime="2026-12-07 20:24:58.235194469 +0000 UTC m=+32.423942443" watchObservedRunningTime="2026-12-07 20:24:58.235365736 +0000 UTC m=+32.424113705"
+Dec 07 20:24:58 w1 kubelet[23359]: I1207 20:24:58.933054   23359 allocation_manager.go:775] "Pod admission denied" podUID="0d7444a9-6c9c-47aa-8c62-39babc12aa36" pod="default/worker" reason="OutOfcpu" message="Node didn't have enough resource: cpu, requested: 3250, used: 6600, capacity: 8000" rejectionType=1 operation="update"

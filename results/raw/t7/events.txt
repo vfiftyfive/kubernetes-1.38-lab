@@ -1,0 +1,7 @@
+LAST SEEN   TYPE     REASON            OBJECT   MESSAGE
+17s         Normal   Scheduled         pod/t7   Successfully assigned default/t7 to w1
+16s         Normal   Pulled            pod/t7   Container image "busybox:1.37" already present on machine and can be accessed by the pod
+16s         Normal   Created           pod/t7   Container created
+16s         Normal   Started           pod/t7   Container started
+13s         Normal   ResizeStarted     pod/t7   Pod resize started: {"containers":[{"name":"app","resources":{}}],"volumes":[{"name":"cache","emptyDir":{"medium":"Memory"}}],"generation":2}
+13s         Normal   ResizeCompleted   pod/t7   Pod resize completed: {"containers":[{"name":"app","resources":{}}],"volumes":[{"name":"cache","emptyDir":{"medium":"Memory"}}],"generation":2}

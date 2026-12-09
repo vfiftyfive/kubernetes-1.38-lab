@@ -1,0 +1,8 @@
+=== s2 ===
+memory.swap.max: 274120704
+=== s3 ===
+memory.swap.max: 274120704
+=== s4 ===
+memory.swap.max: 274120704
+=== s5 ===
+memory.swap.max: max

@@ -1,0 +1,8 @@
+pids.current: 127
+pids.events: max 1
+cri-containerd-001642a9fa4f4dfa5cd10edf12c72548f497a3408cb5fe8fdc50c4deca9b9e39.scope:
+  pids.current: 1
+cri-containerd-2afa830c7c376133607a2aed46e3da89d1017e68f51376c59049088fe414eedb.scope:
+  pids.current: 125
+cri-containerd-973be69891d34313f5ed509973666e1162055295033206cf16aa1f422e84beef.scope:
+  pids.current: 1

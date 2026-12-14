@@ -24,6 +24,9 @@ Gate defaults are read from `pkg/features/kube_features.go` at tag `v1.38.0-rc.0
 | 6252 | Hugepages in `systemReserved` / `kubeReserved` | none | new | on | T9 |
 | 4815 | DRA partitionable devices | `DRAPartitionableDevices` | GA, locked | on | T10 |
 | 5075 | DRA consumable capacity | `DRAConsumableCapacity` | GA | on | T10 |
+| 5007 | DRA device binding conditions | `DRADeviceBindingConditions` | GA, locked | on | not tested, needs a driver that sets binding conditions |
+| 5075 | DRA fractional capacity ranges | `DRAFractionalCapacityRange` | GA | on | not tested |
+| 5690 | DRA preemption | `DRAPreemption` (kube-scheduler only) | Alpha | off | T10b, planned on rc.1 |
 | 5517 | DRA node allocatable resources | `DRANodeAllocatableResources` | Beta | off (on at min-compat 1.38) | T10 note |
 | 4033 | cgroup driver from CRI, legacy path off | `KubeletCgroupDriverFromCRI` (GA since 1.34) | breaking change | on | T0 |
 | 2570 | Memory QoS reservation policy | `NodeMemoryReservationPolicy` | Alpha | off | out of scope, see 1.37 Memory QoS post |
@@ -315,11 +318,29 @@ On `w1` with 2 MiB hugepages pre-allocated (`vm.nr_hugepages=512`), set `systemR
 
 **Run.** Deploy `kubernetes-sigs/dra-example-driver` with partitionable devices enabled, create three claims that fit inside one device and a fourth that would overflow its counters. Record which node and device each claim lands on, and the scheduling failure message for the fourth. Then one claim requesting a capacity slice (`capacity.requests`), and record `allocation.devices.results[].consumedCapacity`.
 
+**Requirement for consumable capacity.** Several claims share one device only when the driver sets `allowMultipleAllocations: true` on that device in its ResourceSlice. Without it, the first claim takes the whole device. (Field in `k8s.io/api/resource/v1`, `Device.AllowMultipleAllocations`, at v1.38.0-rc.1.)
+
 **Optional GPU iteration.** `n1-standard-4` + Tesla T4. Record whether the NVIDIA DRA driver version available on the day publishes partitionable devices for this GPU. If it does not, say so in the article, as the 1.36 and 1.37 posts did.
 
 **Note on KEP-5517.** `DRANodeAllocatableResources` is beta but off by default in 1.38, and the alpha status field was replaced (`ExtraNodeAllocatableResources`). Pods created under the alpha must be recreated after upgrade. This goes in the upgrade checklist, no test.
 
 ---
+
+## T10b. DRA preemption (KEP-5690 alpha), planned on rc.1, not run yet
+
+**What changed.** At v1.37.0 the scheduler's DRA plugin returns `nil` from `PreFilterExtensions()`, so a preemption dry run never counts a victim's devices as freed, and a high-priority pod waiting on a DRA device stays Pending. At v1.38.0-rc.1, with `DRAPreemption` on, the plugin simulates the device release when it removes a candidate victim, then holds the freed devices for the nominated preemptor while the victim's claim is deallocated (`preemption.go`, `holds.go`, `victimextensions.go` in `pkg/scheduler/framework/plugins/dynamicresources`).
+
+**Alpha scope, from the code comments.**
+- The gate is read by kube-scheduler only.
+- The preemptor's claims must be owned by the pod (ResourceClaimTemplate). A shared claim referenced by name turns DRA preemption off for that pod.
+- A victim's claim counts as releasable only when the victim owns it, no other consumer reserves it, and at least one of its devices is node-local and allocated exclusively. A victim that only holds shares of a consumable-capacity device frees nothing.
+- Pods that use DRA-backed extended resources, or that belong to a PodGroup, are out of scope (workload-aware preemption handles pod groups).
+
+**Predict.** With the gate off, the high-priority pod stays Pending with a DRA filter failure. With it on, the low-priority pod is preempted, its claim is deallocated, and the high-priority pod gets the same device.
+
+**Run.** Example DRA driver from T10, one node with one device. `lab-low` pod with a claim from a ResourceClaimTemplate holds the device. Then a `lab-high` pod with the same template. Repeat with `DRAPreemption=true` in the kube-scheduler manifest. A third iteration with the victim holding only a consumable-capacity share confirms nothing is preempted.
+
+**Record.** Time from the high-priority pod's creation to the victim's `Preempted` event, and to the preemptor's `Running`, n=10. The scheduler events. Which device each claim got.
 
 ---
 

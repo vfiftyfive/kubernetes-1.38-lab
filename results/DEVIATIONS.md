@@ -14,3 +14,4 @@ All mechanical. None touch a prediction.
 | 8 | containerd installed from GitHub release tarball 2.1.9 | guide says 2.1.x; Docker apt repo not required |
 | 9 | kubeadm/kubelet/kubectl from `dl.k8s.io` binaries | no 1.38 packages on `pkgs.k8s.io` yet (403) |
 | 10 | T8 and T10 GPU iteration labeled "not tested" | no w3 / no T4 node in this run |
+| 11 | T3 PDB victim test | `filler-pdb` selected no pods (`expectedPods: 0`), so the PDB result is void; rerun with the label on the filler before drawing any conclusion |

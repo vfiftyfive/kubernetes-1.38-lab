@@ -610,7 +610,7 @@ default        90s         Normal    NoPods                    poddisruptionbudg
 
 ### Gap
 
-Default and Never match (victim~172ms, done~880ms; Never stays Deferred). PDB minAvailable:1 did not block resize preemption.
+Default and Never match (victim~172ms, done~880ms; Never stays Deferred). The PDB check is void: its selector matched no pods (expectedPods: 0), so this run says nothing about whether a PDB affects resize preemption.
 
 
 ## T4. Infeasible resizes now come back on their own when the node grows (KEP-3953 alpha) (optional)

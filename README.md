@@ -16,3 +16,7 @@ scripts/run-all.sh
 That creates the three VMs, bootstraps the cluster, runs the tests in order and tears everything down at the end. If a test fails halfway, run `infra/teardown.sh` yourself, or the VMs keep billing.
 
 One thing that cost me a rerun: add a dynamic container with a strategic merge patch. A JSON merge patch replaces the whole container list.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).

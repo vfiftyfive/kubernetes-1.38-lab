@@ -20,7 +20,7 @@ T3 mixed: both hi-a and hi-b reached cpu=3 in every run, because hi-a's preempti
 
 ## T2 grow (status.resources only, 50 ms poll)
 
-n=10, median 204 ms, min 199, max 219
+n=10, median 203.5 ms, min 199, max 219
 raw: [199, 201, 201, 203, 203, 204, 204, 205, 205, 219]
 
 ## T3 default preemption
@@ -28,7 +28,7 @@ raw: [199, 201, 201, 203, 203, 204, 204, 205, 205, 219]
 victim n=10, median 88 ms, min 85, max 90
 raw: [85, 86, 86, 88, 88, 88, 88, 89, 90, 90]
 
-done n=10, median 298 ms, min 294, max 303
+done n=10, median 297.5 ms, min 294, max 303
 raw: [294, 295, 296, 297, 297, 298, 299, 301, 301, 303]
 
 ## T3 mixed (who finished first)

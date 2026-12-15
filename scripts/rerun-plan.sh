@@ -30,7 +30,7 @@ xs=[float(l) for l in sys.stdin if l.strip()]
 xs.sort()
 n=len(xs)
 med=xs[n//2] if n%2 else (xs[n//2-1]+xs[n//2])/2
-print(f"n={n} median={med:.0f} min={min(xs):.0f} max={max(xs):.0f}")
+print(f"n={n} median={med:.1f} min={min(xs):.0f} max={max(xs):.0f}")
 print("raw="+",".join(str(int(x)) if x==int(x) else str(x) for x in xs))
 '
 }
@@ -668,7 +668,7 @@ def fmt(xs):
     xs=sorted(xs)
     n=len(xs)
     med = xs[n//2] if n%2 else (xs[n//2-1]+xs[n//2])/2
-    return f"n={n}, median {med:.0f} ms, min {min(xs)}, max {max(xs)}\nraw: {xs}"
+    return f"n={n}, median {med:.1f} ms, min {min(xs)}, max {max(xs)}\nraw: {xs}"
 
 lines=[]
 lines.append("# Rerun session (REVIEW.md iteration plan)\n")

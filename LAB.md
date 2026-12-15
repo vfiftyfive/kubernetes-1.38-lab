@@ -28,7 +28,7 @@ Gate defaults are read from `pkg/features/kube_features.go` at tag `v1.38.0-rc.0
 | 5075 | DRA fractional capacity ranges | `DRAFractionalCapacityRange` | GA | on | not tested |
 | 5690 | DRA preemption | `DRAPreemption` (kube-scheduler only) | Alpha | off | T10b, planned on rc.1 |
 | 5517 | DRA node allocatable resources | `DRANodeAllocatableResources` | Beta | off (on at min-compat 1.38) | T10 note |
-| 4033 | cgroup driver from CRI, legacy path off | `KubeletCgroupDriverFromCRI` (GA since 1.34) | breaking change | on | T0 |
+| 4033 | cgroup driver from CRI, fallback removal announced for 1.38 | `KubeletCgroupDriverFromCRI` (GA since 1.34) | announced, did not ship in 1.38 | on | T0 |
 | 2570 | Memory QoS reservation policy | `NodeMemoryReservationPolicy` | Alpha | off | out of scope, see 1.37 Memory QoS post |
 | 5526 | Pod-level resource managers | `PodLevelResourceManagers` | still Beta | off | not tested, unchanged since 1.37 |
 | 5758 | Per-container ulimits | CRI field only, no Pod API gate | plumbing | n/a | not testable from the Pod API |
@@ -83,6 +83,8 @@ nodecat() { # $1 pod, rest: files relative to pod cgroup
 ## T0. Upgrade gate: the kubelet asks the runtime for its cgroup driver (KEP-4033)
 
 **Why it matters.** The sneak peek calls this the breaking change of 1.38. If the runtime does not answer the CRI `RuntimeConfig` call, the kubelet exits before the node registers.
+
+**Update after the run.** The removal did not ship. At v1.38.0-rc.0 and rc.1, the kubelet still falls back to its configured `cgroupDriver` when the runtime returns Unimplemented, and kubeadm's preflight warning changed from "will be removed in 1.38" to "a future release". The lab nodes reported `systemd` only because `infra/node-bootstrap.sh` sets `SystemdCgroup = true`; stock containerd 2.x reports `cgroupfs`.
 
 **Predict.**
 - Default kubeadm init on containerd 2.x: node registers, no `cgroupDriver` in `/var/lib/kubelet/config.yaml`.
@@ -322,7 +324,7 @@ On `w1` with 2 MiB hugepages pre-allocated (`vm.nr_hugepages=512`), set `systemR
 
 **Optional GPU iteration.** `n1-standard-4` + Tesla T4. Record whether the NVIDIA DRA driver version available on the day publishes partitionable devices for this GPU. If it does not, say so in the article, as the 1.36 and 1.37 posts did.
 
-**Note on KEP-5517.** `DRANodeAllocatableResources` is beta but off by default in 1.38, and the alpha status field was replaced (`ExtraNodeAllocatableResources`). Pods created under the alpha must be recreated after upgrade. This goes in the upgrade checklist, no test.
+**Note on KEP-5517.** `DRANodeAllocatableResources` is beta but off by default in 1.38, and the alpha status field was replaced (`AdditionalNodeAllocatableResources`). Pods created under the alpha must be recreated after upgrade. This goes in the upgrade checklist, no test.
 
 ---
 

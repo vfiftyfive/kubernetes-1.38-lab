@@ -50,11 +50,11 @@ A resize larger than the node's whole allocatable is rejected at admission. It n
 
 Fix: nothing to fix on the pod. That pod needs a bigger node.
 
-## Dynamic container add restarts the pod
+## Dynamic container add kills the main container
 
-No error message for this one. The add takes ~30 s and the main container restarts.
+No error message for this one. The add takes ~30 s and the main container is killed (exit 137), leaving the pod in Error.
 
-That's a JSON merge patch on `pods/dynamic`: it replaces the whole container list. Use a strategic merge patch and the add takes ~300 ms with no restart. See `results/RERUN.md`.
+That's a JSON merge patch on `pods/dynamic`: it replaces the whole container list. Use a strategic merge patch and the add takes ~300 ms and the main container keeps running. See `results/RERUN.md`.
 
 ## `cannot allocate all claims`
 

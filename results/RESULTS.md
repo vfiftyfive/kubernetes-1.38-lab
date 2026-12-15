@@ -2,6 +2,8 @@
 
 **Version:** v1.38.0-rc.0
 **Status:** RC run complete
+
+> The timings in this file come from the first run (n=3). The post quotes the n=10 reruns in [RERUN.md](RERUN.md), which supersede the T2, T3 and T11 numbers here.
 **Predictions frozen before first VM:** yes (this file)
 
 Every prediction below is copied from the lab guide before any cluster existed.
@@ -88,6 +90,7 @@ Dec 07 14:30:01 cp kubelet[37141]: E1207 14:30:01.661554   37141 run.go:72] "com
 1. Default init: matches — no cgroupDriver field; journal shows CRI-sourced systemd driver.
 2. Hand-added cgroupDriver: systemd: prediction failed. Kubelet starts and stays Ready. Even cgroupDriver: cgroupfs is accepted then overridden by CRI.
 3. LegacyCgroupDriverFallback: matches — ABSENT_FROM_HELP; startup error: unrecognized feature gate: LegacyCgroupDriverFallback.
+4. Source check after the run: the fallback removal announced for 1.38 did not ship. The rc.0 and rc.1 kubelet still falls back to its configured `cgroupDriver` when the runtime returns Unimplemented, so item 2 is the designed behaviour, not leniency. The `systemd` answer comes from `SystemdCgroup = true` in the lab's containerd config.
 
 
 ## T1. Pod-level resources are GA: one budget, two containers (KEP-2837)

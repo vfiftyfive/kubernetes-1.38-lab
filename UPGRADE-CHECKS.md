@@ -8,13 +8,12 @@ A note on the cgroup driver: the November sneak peek announced that 1.38 would r
 
 1. Confirm your container runtime implements the CRI `RuntimeConfig` call (containerd 2.0 or later, CRI-O 1.28 or later) and reports the cgroup driver you expect, ahead of the fallback removal planned for a future release.
 2. Remove `cgroupDriver` from your kubelet and kubeadm configs.
-3. Delete any of the 30 removed feature gates from kubelet configs, kubeadm `extraArgs` and component flags.
+3. Delete any of the 30 removed feature gates from kubelet configs, kubeadm `extraArgs`, component flags and the `kube-proxy` ConfigMap.
 4. List the pods on `LimitedSwap` nodes whose pod-level memory request equals their limit.
 5. Delete `KUBECTL_REMOTE_COMMAND_WEBSOCKETS` and `KUBECTL_PORT_FORWARD_WEBSOCKETS` from scripts and CI, since kubectl exec, attach, cp and port-forward now always use WebSockets, with SPDY as a fallback.
 6. Change `name` to `command` in the allowlist entries of kuberc.
-7. Review webhooks that match TokenReview, SubjectAccessReview or the other review resources.
-8. Plan the move of any cgroup v1 node to cgroup v2.
-9. Recreate pods that relied on the alpha status field of DRA node allocatable resources (KEP-5517).
+7. Plan the move of any cgroup v1 node to cgroup v2.
+8. Recreate pods that relied on the alpha status field of DRA node allocatable resources (KEP-5517).
 
 ## Read-only checks
 
@@ -55,6 +54,15 @@ grep -rnwE "$(sed -n 's/^| \([A-Za-z]*\) |.*/\1/p' results/removed-feature-gates
 
 Run it from a checkout of this repo, or copy `results/removed-feature-gates.md` to the node first. The `-w` flag keeps live gates such as `InPlacePodVerticalScalingSchedulerPreemption` from matching `InPlacePodVerticalScaling`. Any hit stops that component from starting with `unrecognized feature gate`. See [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
+kube-proxy doesn't read its gates from disk on a kubeadm cluster: they live in the `kube-proxy` ConfigMap, and `NFTablesProxyMode` is a kube-proxy gate. Run the same pattern against it from any machine with cluster access:
+
+```bash
+kubectl -n kube-system get cm kube-proxy -o yaml | \
+  grep -nwE "$(sed -n 's/^| \([A-Za-z]*\) |.*/\1/p' results/removed-feature-gates.md | grep -v '^Gate$' | paste -sd'|')"
+```
+
+The same applies to any other component you run as a DaemonSet with its own config.
+
 ### Pods that lose swap
 
 On `LimitedSwap` nodes, these pods get no swap after the upgrade. Set `NODES` to the names of your `LimitedSwap` nodes:
@@ -89,4 +97,4 @@ Also drop `cgroupDriver` from any `KubeletConfiguration` in the kubeadm config f
 
 ### Remove a removed feature gate
 
-Delete the name from the file the grep above pointed to, then restart that component.
+Delete the name from the file the grep above pointed to, then restart that component. For kube-proxy, edit the ConfigMap with `kubectl -n kube-system edit cm kube-proxy`, then restart the DaemonSet with `kubectl -n kube-system rollout restart ds kube-proxy`.
